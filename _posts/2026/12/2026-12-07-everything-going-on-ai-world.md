@@ -8,6 +8,7 @@ keywords: agent readability, llms.txt, Markdown mirrors, Developer Knowledge API
 rebrandly: https://idbwrtng.com/everything-going-on-ai-world
 description: "This post provides a quick tour of the AI-related documentation projects moving at once in my world right now. Topics include serving Markdown mirrors at .md, adding llms.txt and 50+ quick reference pages, exploring the Developer Knowledge API, tracking agentic traffic, running scheduled and group-agent skills, moving from an F to an A on afdocs.dev, wrapping up the AI Book Club after 19 books, and preparing a 2027 focus on designing docs for agents."
 image: everything-going-on-ai-world-napkin-thumb.jpg
+linkedin: https://lnkd.in/p/guTeU99F
 ---
 
 * TOC
