@@ -8,7 +8,7 @@ keywords: 2027 roadmap, technical writing, designing docs for agents, agent read
 rebrandly: https://idbwrtng.com/2027-roadmap-docs-for-agents
 description: "A three-phase roadmap for technical writers heading into 2027, adapted from a recent presentation. Phase 1 uses agent skills to compress routine doc maintenance, Phase 2 focuses on designing and testing documentation for coding agents alongside human developers and non-technical builders, and Phase 3 feeds recurring agent friction back into product design to earn share of model."
 image: 2027-roadmap-docs-for-agents-napkin-thumb.jpg
-pulbished: false
+published: false
 ---
 
 * TOC
