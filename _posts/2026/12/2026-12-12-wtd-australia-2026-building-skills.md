@@ -16,6 +16,7 @@ podcast_file_size: 28.8
 podcast_duration: "00:32:35"
 podcast_length: 27973868
 image: wtdauyoutubethumb.jpg
+linkedin: https://lnkd.in/p/gbZx-jxb
 ---
 
 The recording of my presentation at [Write the Docs Australia 2026](https://www.writethedocs.org/conf/australia/2026/) is now live on YouTube. The talk, which I gave remotely on December 3, 2026, covers how to design agent skills that automate recurring internal authoring workflows. I also contextualized this shift within a larger strategy - automating (as much as possible) the regular documentation work so you can focus on more strategic, high value tasks like making documentation agent-readable, influencing agent behavior/workflows, and listening for product frictions. Below you'll find the recording, slides, presentation description, and a cleaned-up transcript.

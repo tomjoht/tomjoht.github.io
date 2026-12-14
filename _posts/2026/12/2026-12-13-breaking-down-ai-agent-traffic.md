@@ -9,6 +9,7 @@ keywords: agentic traffic, AI agent traffic, coding agents, Claude Code WebFetch
 rebrandly: https://idbwrtng.com/breaking-down-ai-agent-traffic
 description: "Mintlify, DeveloperHub, and Fern recently published reports showing that roughly half of developer doc traffic is now non-human. This post breaks down what's inside that traffic (coding agents, AI assistants, crawlers, and spoofed scanners), how Claude Code's WebFetch actually reads your pages, why low-volume MCP traffic can signal higher intent, five practical takeaways for doc sites, and why you should assemble your own agentic traffic report."
 image: four_types_nonhuman_trafficthumb.png
+linkedin: https://lnkd.in/p/gTKnQGhU
 ---
 
 * TOC
