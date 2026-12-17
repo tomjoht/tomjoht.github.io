@@ -8,6 +8,7 @@ keywords: agent analytics, AI agent traffic, agent traffic report, MCP retrieval
 rebrandly: https://idbwrtng.com/making-agent-analytics-actionable
 description: "In my previous post, <a href='/blog/breaking-down-ai-agent-traffic'>Breaking down AI agent traffic</a>, I wrote about the importance of putting together your own agent traffic report. In this post, I'll expand on this idea with more guidance. My agent analytics effort in progress and I'm documenting my journey here, so be patient and feel free to provide input to help steer it."
 image: making-agent-analytics-actionable-charcoal-thumb.jpg
+linkedin: https://lnkd.in/p/gexz8R62
 ---
 
 <figure><a href="{{site.media}}/making-agent-analytics-actionable-charcoal.jpg"><img style="max-width: 650px" src="{{site.media}}/making-agent-analytics-actionable-charcoal.jpg" alt="Charcoal sketch showing chaotic charts, broken links, and faint bot silhouettes on the left being examined through a hand-held magnifying glass in the center, resolving on the right into signpost arrows, clean document pages, a wrench and gear fixing a page corner, and task cards arranged in a weekly loop" /></a><figcaption>Turning messy agent analytics into scoped, repeatable doc improvements takes human scrutiny in the middle.</figcaption></figure>
