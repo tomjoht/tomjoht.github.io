@@ -27,8 +27,11 @@ Before the formal annual predictions posts started in 2015, I wrote several year
 - **2010 (directions):** [Directions I'm Going in 2010](/2010/01/04/directions-im-going-in-2010/) *(Jan 4, 2010)* — Companion to the Dec 2009 trends post, outlining the practical directions for 2010 (collaborative authoring, customer-owned docs, screencasts, and design reviews).
 - **2010 (trends):** [Top Trends in Technical Communication](/2009/12/23/i-find-that-youre-very-central-and-visible-responding-to-reader-questions/) *(Dec 23, 2009)* — Ranked top 10 trends in technical communication heading into 2010, from collaborative authoring and social media to DITA, cloud, and user-generated content.
 
-## Related podcasts and trends series
+## Related podcasts, talks, and trends series
 
 - **2026 podcast:** [Podcast: Tech comm predictions for 2026 (Phase One)](/blog/predictions-2026-tech-comm-podcast) *(Jan 25, 2026)* — A conversation with Fabrizio Ferri-Benedetti discussing 2026 predictions for tech comm.
 - **2022–2023 series:** [Trends to follow or forget](/trends/trends-to-follow-or-forget-intro.html) *(Feb 2022 – Mar 2023)* — Instead of standalone annual predictions posts during these years, this 17-part series examined long-running tech comm trends from HATs and DITA to docs-as-code and generative AI.
+- **2020 article & webinar:** [ISTC article on developer documentation trends](/blog/developer-documentation-trends-istc-article/) *(Aug 31, 2020)* and [How Trends in API Documentation Differ from other Tech Comm Trends](/blog/upcoming-webinar-trends-api-docs-differ-from-other-trends/) *(Mar 12, 2020)* — Findings from the 2020 Developer Documentation Survey on how developer doc trends diverge from traditional tech comm.
+- **2020 essay:** [*How* you write influences *what* you write](/blog/how-you-write-influences-what-you-write/) *(Feb 20, 2020)* — Interpreting tech comm trends through shifts from PDF to web, DITA, wikis, CCMSs, and docs-as-code.
+- **2019 talks:** [Recording of Tech Comm Trends Presentation (STC Puget Sound)](/blog/tech-comm-trends-stc-puget-sound/) *(Jun 8, 2019)* and [Recording of Trends presentation on The Content Wrangler BrightTALK channel](/2019/01/17/recording-brighttalk-trends/) *(Jan 17, 2019)* — Recorded presentations covering major tech comm trends in 2019.
 - **2017 podcast:** [Write the Docs Podcast episode 3: Trends for 2017](/2017/02/03/wtd-podcast-trends-2017/) *(Feb 3, 2017)* — A Write the Docs podcast episode discussing top technical writing trends for 2017.
