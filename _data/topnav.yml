@@ -81,12 +81,12 @@ topnav_dropdowns:
       folderitems:
         - title: AI courses hub
           url: /ai/index.html
-        - title: "Course: Agent skills"
+        - title: Agent skills
           url: /ai/skills.html
-        - title: "Course: Prompt engineering"
-          url: /ai/prompt-engineering.html
-        - title: "Course: Use cases for AI"
-          url: /ai/use-cases.html
+        - title: Product skills
+          url: /ai/product-skills.html
+        - title: Feedback loops for improving docs
+          url: /ai/from-logs-to-improvements.html
         - title: AI category posts
           url: /category-ai/
         - title: AI Book Club

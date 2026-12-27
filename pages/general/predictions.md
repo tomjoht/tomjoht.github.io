@@ -18,6 +18,8 @@ Every year or so, I publish a post looking ahead at where technical communicatio
 - **2015 (real):** [My *real* top 10 technical writing trend predictions for 2015](/2015/01/05/my-real-top-10-technical-writing-trend-predictions-for-2015/) *(Jan 5, 2015)* — The serious follow-up covering doc sites that help sell products, APIs, developer docs, and tools.
 - **2015 (satirical):** [Predictions for Top 10 Technical Writing Trends for 2015](/2015/01/01/top-10-technical-writing-predictions-for-2015/) *(Jan 1, 2015)* — A tongue-in-cheek New Year's Day predictions post that led to the serious follow-up four days later.
 
+{% include ads.html %}
+
 ## Earlier New Year's trends and directions posts (2009–2011)
 
 Before the formal annual predictions posts started in 2015, I wrote several year-end and New Year's posts covering top trends and where I saw my own tech comm work heading:

@@ -91,6 +91,8 @@ That said, I was overwhelmed by how much writers actually read. From the looks o
 No doubt tools like Google Scholar helped them locate a network of relevant texts about a subject. Even so, I needed to figure out a system for storing quotations and summaries of books (my method for a “_commonplace book”_) so that I could reference the quotations later in posts. I tried using Foam (a personal knowledge management tool) for storing quotes, which included backlink functionality based on topic keywords, but the method didn’t stick.
 
 
+{% include ads.html %}
+
 ## Were book clubs worth joining or starting? {#were-book-clubs-worth-joining-or-starting}
 
 If I didn’t write book reviews, what substitute activities could be worth pursuing instead? Book clubs? I’d been reading books related to the auto industry as a way to increase my interest and knowledge of the domain I worked in (maps in cars). Because I discovered some really interesting books (_Autonomy_, _Autonorama_, _Why We Drive_, _Ludicrous [Tesla]_, _Crash Course_, _Mobility 2040_, _The Geography of Nowhere_, and more), I wondered if perhaps I should start a book club at my workplace for this niche. Or perhaps including book summaries and commentary in org newsletters could work? I couldn’t quite figure out what to do with the knowledge from books. 

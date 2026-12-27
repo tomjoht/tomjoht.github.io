@@ -52,6 +52,8 @@ I wasn’t sure what was happening to me, but suddenly I wanted to turn back tim
 I also returned to carrying around a separate wallet (rather than using a smartphone case that includes a wallet case built-in). Using more single-function devices (phone, wallet, camera), I needed a sling bag to carry them. Admittedly, the sling bag was a mens' purse (murse) but if slung diagonally (commando-like), it looked more masculine. Carrying my phone this way (in the bag, out of sight) deterred me from interacting with it. 
 
 
+{% include ads.html %}
+
 ## Texting {#texting}
 
 Texting on a basic phone, with its 9-digit number pad, proved the greatest challenge. I couldn’t find a technical workaround that made texting easy. The only workaround was to mirror the entire device on my computer and text from my computer keyboard, but this required connecting my phone to my computer. I upgraded from scrcpy to Vysor for phone mirroring, but this didn’t solve texting when I wasn’t at a computer. I tried making phone calls more, and at times this resulted in a positive, more enriching conversation. But most of the time, it was just cumbersome.

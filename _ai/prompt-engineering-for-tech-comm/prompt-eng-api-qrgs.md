@@ -10,6 +10,8 @@ order: 17
 rebrandly: https://idbwrtng.com/api-qrg-challenges-of-long-content
 ---
 
+{% include older_ai_note.html %}
+
 {% comment %}
 {% include coffeeshopbook.html %}
 {% endcomment %}

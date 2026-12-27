@@ -147,6 +147,10 @@ The practical test is to look for the flat sentences. If you can't find a plain,
 
 Ranked by how badly each one gives the game away:
 
+- **Thesis-style headings.** Avoid full-sentence, essayistic headings that try to sound like a clever takeaway or Substack subhead (e.g., "The pages that lost most are the ones an AI can answer" or "The audience that stayed behaves the same as it always did"). Use short, plain, descriptive headings that tell the reader what the section is about (e.g., "Lookup and tutorial pages dropped the most" or "How returning readers behaved").
+
+- **Essayistic reframings and "story" clichés.** Avoid phrasing that tries to sound analytical or clever instead of plain, such as "looks less like X and more like Y," "is not an X story," "tells a sharper story," or "the gradient is hard to miss." State the point directly in plain English with no stylistic spin.
+
 - **Rhetorical setup.** Announcing that something is interesting instead of saying it. "Here's a failure mode that gets almost no attention." "Notice what these have in common." "Here's what makes this interesting." Cut the frame and state the thing. If the observation is good, it doesn't need to be introduced as good.
 
 - **Performed hedging.** Hedge the claim, not yourself. A real hedge limits what's being asserted, as in "this probably doesn't scale past thirty products." A performed hedge stages the author's inner state as a credential. "The part that nags at me." "I'd take the messier one every time." "Honestly, I can't construct a version where..." "This was the finding I had the hardest time accepting." Cut the staging and keep the qualification. The calibration table asks for more hedges than a typical AI draft carries, and it means the first kind.

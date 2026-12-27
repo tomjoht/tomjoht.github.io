@@ -79,6 +79,8 @@ I’ve only experienced a handful of urban hubs that satisfy these conditions. W
 Most downtown areas near where I’ve lived, however, such as downtown Renton or downtown Tacoma, fail to meet any of these qualities. Walking to my local Fred Meyer might be useful, but the walk would take 45 minutes instead of a 5 minute drive. The walk is safe, but the cars are so loud and frequent, you can’t even listen to podcasts. The walk is comfortable in the sense that you’re not on the road, you’re on a sidewalk. But there’s no tree cover or other shade. It’s usually hot, long, and tedious. Finally, as for _interesting_, walking along these sidewalks does not provide any visual interest at all. There is only the road, cars, and more cement.
 
 
+{% include ads.html %}
+
 ## Affinity for a place {#affinity-for-a-place}
 
 Paying close attention to the land requires some affinity for the place you’re in. If you have deep cultural, historical, and religious ties to the land, you are more likely to take in those details and remember them. Aboriginal Australians and their Dream Tracks are certainly examples of this. Even a watering hole might have a rich history to it.

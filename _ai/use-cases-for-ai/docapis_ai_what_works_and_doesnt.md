@@ -11,6 +11,9 @@ order: 2
 redirect_from:
 - /learnapidoc/docapis_ai_what_works_and_doesnt.html
 ---
+
+{% include older_ai_note.html %}
+
 {% comment %}
 {% include coffeeshopbook.html %}
 {% endcomment %}

@@ -67,6 +67,8 @@ In this example:
 
 This is different from the `callbacks` object, which describes outgoing requests that are tied to a specific parent API operation. Webhooks are for events that are not directly triggered by a preceding API call from the consumer.
 
+{% include ads.html %}
+
 ## The `jsonSchemaDialect` field
 
 

@@ -11,7 +11,7 @@ folders:
   section: one
   class: first
   description: >
-    AI-powered documentation, covering agent skills, prompt engineering for tech comm scenarios, and general use cases for AI in documentation work.
+    AI-powered documentation, covering agent skills, product skills, and feedback loops for improving docs.
   folderitems:
 
   - title: "Overview"
@@ -23,11 +23,8 @@ folders:
   - title: "Product skills"
     jurl: /ai/product-skills.html
 
-  - title: "Prompt engineering for tech comm scenarios"
-    jurl: /ai/prompt-engineering.html
-
-  - title: "Use cases for AI"
-    jurl: /ai/use-cases.html
+  - title: "Feedback loops for improving docs"
+    jurl: /ai/from-logs-to-improvements.html
 
   - title: "AI Book Club"
     jurl: /ai-book-club/

@@ -11,7 +11,7 @@ order: 23
 
 {% include_relative draft_notice.html %}
 
-The previous topic, [From logs to doc improvements](/ai/from-logs-to-improvements.html), introduced the eight stages of the skill. This topic covers the first stage, which turns a pile of raw transcripts into a table you can sort and count. Raw logs are hard to work with because each session is a free-form conversation. One session might be three lines long, and the next might run for forty turns with pasted code and error messages. Until each session is reduced to the same few fields, you can't compare them.
+The previous topic, [Feedback loops for improving docs](/ai/from-logs-to-improvements.html), introduced the eight stages of the skill. This topic covers the first stage, which turns a pile of raw transcripts into a table you can sort and count. Raw logs are hard to work with because each session is a free-form conversation. One session might be three lines long, and the next might run for forty turns with pasted code and error messages. Until each session is reduced to the same few fields, you can't compare them.
 
 | Input | Output | Post-run review focus |
 |---|---|---|

@@ -47,6 +47,8 @@ The overall result of all this was to become more reliant on the app to navigate
 Given all this context, when I saw a book titled _Wayfinding: The Science and Mystery of How Humans Navigate the World_, by M.R. O’Connor, I decided I needed to read it. This book just scratched the surface of an area I knew almost nothing about. I learned that wayfinding is a robust domain that has been the focus of countless research and studies. Did reading this book teach me the secret to wayfinding? Not really, it’s not a “self-help” book. Wayfinding isn’t a “simple trick” that can be learned overnight, but there are some attitudes (like paying attention to the environment around you) that lead to becoming better at wayfinding. 
 
 
+{% include ads.html %}
+
 ## Questions about wayfinding {#questions-about-wayfinding}
 
 In _Wayfinding: The Science and Mystery of How Humans Navigate the World_, M.R. O’Connor asks these questions:

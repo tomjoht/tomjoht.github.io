@@ -4,95 +4,84 @@ permalink: ai/index.html
 keywords:
 sidebar: sidebar_ai
 section: docapisai
-last-modified: 2026-07-26
+last-modified: 2026-12-27
 ---
 
 {% assign skillsCount = site.data.sidebar_skills.folders.first.folderitems | size %}
 {% assign productSkillsCount = site.data.sidebar_skills.folders[1].folderitems | size %}
 {% assign logsCount = site.data.sidebar_skills.folders[2].folderitems | size %}
-{% assign skillsTotalCount = skillsCount | plus: productSkillsCount | plus: logsCount %}
-{% assign promptCount = site.data.sidebar_prompt_engineering.folders.first.folderitems | size %}
-{% assign useCasesCount = site.data.sidebar_ai_use_cases.folders.first.folderitems | size %}
 
-This section gathers what I've written about AI and technical communication, organized into three self-contained courses. They don't build on each other, and none of them assumes you've finished the others — start with whichever matches what you're trying to do right now. Each course tracks your progress as you move through it, so you can leave and pick up where you left off.
+This course covers how to use AI agents in documentation work. It has three chapters. The first is about building skills for your own writing tasks, the second is about skills and docs that help your users' agents, and the third is about using AI chat logs to find and fix problems in your docs. You can read the chapters in order or start with the one that fits what you're working on. The course tracks your progress, so you can leave and pick up where you left off.
 
 <div class="courseTiles">
 
   <a class="courseTile" href="/ai/skills.html">
-    <span class="courseTile-eyebrow">Course</span>
+    <span class="courseTile-eyebrow">Chapter 1</span>
     <span class="courseTile-name">Agent skills</span>
-    <span class="courseTile-desc">Build reusable instruction files that program an agent to handle the repeatable doc tasks eating your week — plus a chapter on product skills, which route AI agents through your docs.</span>
+    <span class="courseTile-desc">Build reusable instructions that an AI agent follows to handle repeatable documentation tasks.</span>
     <span class="courseTile-foot">
-      <span class="courseTile-count">{{ skillsTotalCount }} lessons</span>
+      <span class="courseTile-count">{{ skillsCount }} lessons</span>
       <span class="courseTile-go" aria-hidden="true">&rarr;</span>
     </span>
   </a>
 
-  <a class="courseTile" href="/ai/prompt-engineering.html">
-    <span class="courseTile-eyebrow">Course</span>
-    <span class="courseTile-name">Prompt engineering</span>
-    <span class="courseTile-desc">Prompting techniques worked out against the scenarios tech writers actually face: meeting notes, release notes, code samples, templates, and more.</span>
+  <a class="courseTile" href="/ai/product-skills.html">
+    <span class="courseTile-eyebrow">Chapter 2</span>
+    <span class="courseTile-name">Product skills</span>
+    <span class="courseTile-desc">Help the AI agents your users work with find and use your product documentation.</span>
     <span class="courseTile-foot">
-      <span class="courseTile-count">{{ promptCount }} topics</span>
+      <span class="courseTile-count">{{ productSkillsCount }} lessons</span>
       <span class="courseTile-go" aria-hidden="true">&rarr;</span>
     </span>
   </a>
 
-  <a class="courseTile" href="/ai/use-cases.html">
-    <span class="courseTile-eyebrow">Course</span>
-    <span class="courseTile-name">Use cases for AI</span>
-    <span class="courseTile-desc">An honest survey of where AI genuinely helps with documentation work — summarizing, comparing, explaining code — and where it still falls short.</span>
+  <a class="courseTile" href="/ai/from-logs-to-improvements.html">
+    <span class="courseTile-eyebrow">Chapter 3</span>
+    <span class="courseTile-name">Feedback loops for improving docs</span>
+    <span class="courseTile-desc">Use AI chat logs to find where users get stuck, fix the docs, and check whether the fixes helped.</span>
     <span class="courseTile-foot">
-      <span class="courseTile-count">{{ useCasesCount }} topics</span>
+      <span class="courseTile-count">{{ logsCount }} lessons</span>
       <span class="courseTile-go" aria-hidden="true">&rarr;</span>
     </span>
   </a>
 
 </div>
 
-## How these courses fit together
-
-The three courses were written at different times, and the order they appeared in tracks both my own learning curve and the industry's. **Use cases for AI** came together in 2023, when the question everyone was asking was simply what these tools were good for at all. **Prompt engineering** followed mostly through 2024, once the tools had clearly proven useful and the harder problem became getting reliable, repeatable results out of them. **Agent skills** is the most recent, and it takes prompting to the next level: instead of crafting a prompt from scratch each time, you engineer a durable set of instructions that an agent runs the same way every time.
-
-That progression is worth knowing before you pick a starting point. Read chronologically — use cases, then prompt engineering, then skills — and you're retracing how the field got here, which is genuinely useful context for understanding why skills are shaped the way they are. Read in reverse and you're starting with current practice and working backward to the reasoning underneath it. Either approach works. Just keep in mind that the earlier material reflects the tools, model capabilities, and assumptions of its moment, and some of it has aged in ways I've tried to flag but haven't always caught.
-
 ## Agent skills
 
-<p class="courseHub-meta">{{ skillsTotalCount }} lessons in three chapters</p>
+<p class="courseHub-meta">{{ skillsCount }} lessons</p>
 
-A skill is a set of structured instructions — a `SKILL.md` file plus supporting resources — that tells an AI agent how to perform a specific task the same way every time. In a sense, skills are a programming language for LLMs: they let you automate the repeatable work that chips away at your week, so you can spend your time on the one-off problems that actually need you.
+A skill is a set of structured instructions that tells an AI agent how to do a specific task the same way every time. It consists of a `SKILL.md` file plus any supporting resources. Skills work well for recurring tasks, such as generating release notes or editing reference docs.
 
-The first chapter covers when a task is worth turning into a skill, how skill directories are structured, where to store them so your agent discovers them, how to keep them modular, and how to test them. It's built around a hands-on project — a skill that edits Javadoc comments without ever touching code — and finishes with advanced patterns like subagents, loops, and reverse engineering.
+This chapter covers when a task is worth turning into a skill, how to structure and store skills, how to keep them modular, and how to test them. It includes a hands-on project in which you build a skill that edits Javadoc comments without changing any code. The last topic covers advanced patterns such as subagents and loops.
 
-A second chapter, [Product skills](/ai/product-skills.html), turns outward: with AI coding agents now making up nearly half of documentation traffic, it looks at skills that route agents through your product docs — how the industry arrived at them, their problems, and the roles tech writers should play in creating, testing, and owning them.
+<a class="btn btn-primary courseHub-btn noCrossRef" href="/ai/skills.html">Start Agent skills &raquo;</a>
 
-A third chapter, [From logs to doc improvements](/ai/from-logs-to-improvements.html), is a blueprint for a machine that turns a messy export of AI chat logs into strategic doc improvements. The machine is a skill made up of sub-skills, covering parsing the logs, triaging the patterns, weighing product priorities, scanning the doc corpus, matching user vocabulary, making the doc updates, testing the results, and improving the skill after each run.
+## Product skills
 
-<a class="btn btn-primary courseHub-btn noCrossRef" href="/ai/skills.html">Start the Agent skills course &raquo;</a>
+<p class="courseHub-meta">{{ productSkillsCount }} lessons</p>
 
-## Prompt engineering for tech comm scenarios
+Product skills are for the people who use your product. Developers increasingly work through AI coding agents, and a product skill can point those agents to the right docs. However, product skills also have problems, and in many cases improving the docs themselves might help more.
 
-<p class="courseHub-meta">{{ promptCount }} topics</p>
+This chapter covers how product skills are built and distributed, what the research says about them, and the docs-first approach. It also explains how to make docs accessible to agents and what roles tech writers can play.
 
-Prompt engineering means crafting prompts in a way that yields the result you actually want. The techniques themselves are fairly intuitive, but few people have applied them meticulously to the scenarios technical writers face day to day — which is what this course does.
+<a class="btn btn-primary courseHub-btn noCrossRef" href="/ai/product-skills.html">Start Product skills &raquo;</a>
 
-Topics include decomposing complex tasks, turning engineering meetings into organized notes, populating documentation templates, gathering source material for context, error checking AI output, generating release notes from file diffs, jump-starting code samples, mining log messages from doc builds, and working with issue tracking systems.
+## Feedback loops for improving docs {#feedback-loops}
 
-<a class="btn btn-primary courseHub-btn noCrossRef" href="/ai/prompt-engineering.html">Start the Prompt engineering course &raquo;</a>
+<p class="courseHub-meta">{{ logsCount }} lessons</p>
 
-## Use cases for AI
+When people use an AI assistant or coding agent with your product, the chat logs show where they get stuck. This chapter is a blueprint for a skill that reads those logs, finds the patterns, and proposes doc updates. You run it regularly, so each round of logs can show whether the earlier fixes helped.
 
-<p class="courseHub-meta">{{ useCasesCount }} topics</p>
+The lessons follow the eight stages of the skill, from parsing the logs through testing the results and improving the skill itself.
 
-LLM-based tools like ChatGPT, Gemini, and Claude can help with a surprising amount of documentation work: understanding and writing code, getting advice on grammar and style, distilling needed updates out of long bug threads, summarizing dense content, synthesizing insights from scattered feedback, and comparing API responses against schemas.
-
-This section surveys those use cases honestly — including what doesn't work well. Using AI tools takes real direction, review, and guidance, so don't expect too much from them. Within those limits, though, they can do some of the work in genuinely impressive ways.
-
-<a class="btn btn-primary courseHub-btn noCrossRef" href="/ai/use-cases.html">Start the Use cases for AI course &raquo;</a>
+<a class="btn btn-primary courseHub-btn noCrossRef" href="/ai/from-logs-to-improvements.html">Start Feedback loops for improving docs &raquo;</a>
 
 ## Also in this section
 
 * **[AI Book Club](/ai-book-club/)** — an online book club for reading and discussing books about AI, with recordings, notes, and discussion threads from past sessions.
-* **[AI category posts](/category-ai/)** — blog posts about AI and tech comm that don't belong to any of the courses above.
+* **[AI category posts](/category-ai/)** — blog posts about AI and tech comm that don't belong to the course above.
 
 {% include ads.html %}
+
+<p class="courseHub-older"><small>Older courses: <a href="/ai/prompt-engineering.html">Prompt engineering for tech comm</a> (mostly 2024) and <a href="/ai/use-cases.html">Use cases for AI</a> (2023).</small></p>

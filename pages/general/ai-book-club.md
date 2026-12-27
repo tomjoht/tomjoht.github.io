@@ -78,6 +78,8 @@ Meeting on a Sunday morning didn't fit everyone's schedule, and that turned out 
 
 Live attendance averaged roughly four to eight people per session, which proved to be the right size. Much like a dinner table conversation, four to eight participants gives everyone room to speak and build on each other's points, whereas groups past ten or twelve tend to turn most attendees into bystanders watching a panel.
 
+{% include ads.html %}
+
 ### Prep docs, recordings, and shownotes {#recording}
 
 Before each monthly call, a shared Google Doc summarized the book's main arguments and listed a handful of discussion questions to get the conversation moving. Sessions started out on Google Meet and later moved to Riverside for cleaner multi-track audio and video recording.

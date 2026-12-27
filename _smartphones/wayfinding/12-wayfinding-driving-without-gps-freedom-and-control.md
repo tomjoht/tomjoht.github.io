@@ -40,6 +40,8 @@ However, Crawford is suspicious about the agenda of the system performing the au
 Hundreds of people across dozens of teams work on major software products. However, ask any individual questions about why or what algorithm drives the logic, and other details, and you’ll quickly find that all these teams are siloed. They understand their stewardship only; almost no one understands the bigger picture.
 
 
+{% include ads.html %}
+
 ## Pushing back {#pushing-back}
 
 My act of removing GPS while driving could be seen as a symbolic gesture of removing algorithms influencing my life. Perhaps the renewed sense of control wasn’t about driving, but about taking back control.

@@ -81,6 +81,8 @@ In a personal way, I rediscovered the joy of reading. If I returned to my smartp
 There’s only one way to find out. I switched my SIM card back into my smartphone and put my basic phone up for sale on eBay. With this move, I began the second phase of my experiment: living with a stripped-down smartphone.
 
 
+{% include ads.html %}
+
 ## My adjusted rules {#my-adjusted-rules}
 
 Even though I’d returned to the smartphone, I still wanted to keep many of the previous rules I’d set. As I said, when new technologies come out, they often undergo an adjustment period as we try to figure out how to best integrate them into our lives, what boundaries we should set for them, and so on. It’s not too unlike figuring out the most efficient route to commute to work. I spent many mornings trying out different combinations of car + train + bike before settling on the commute I prefer the most (see http://y2u.be/FxMU3pP1bLE). Same with my smartphone rules here. Consider this phase two of my rules.

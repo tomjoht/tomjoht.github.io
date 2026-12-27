@@ -122,6 +122,8 @@ Think of concentration as a brain muscle. You have to strengthen your concentrat
 <figure><img class="large" src="{{site.media}}/trainmybrainmuscles.jpg" alt="Train your brain's muscles" /><figcaption>Think of concentration as a brain muscle. You have to strengthen your concentration ability to get better at it. Our natural tendency is to stray off task and occupy our attention with easy things. Resist this tendency, and you'll get better at immersion in deep work.</figcaption></figure>
 
 
+{% include ads.html %}
+
 ## Routines {#routines}
 
 Another technique for carving sustained focus periods is to rely on routines. If you can build structures for your day that encourage deep work habits, you’ll be much more productive. Newport says, “The key to developing a deep work habit is to move beyond good intentions and add _routines_ and _rituals_ to your working life designed to minimize the amount of your limited willpower necessary to transition into and maintain a state of unbroken concentration” (100).

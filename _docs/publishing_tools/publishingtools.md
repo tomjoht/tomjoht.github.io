@@ -17,3 +17,5 @@ redirect_from:
 {% include chapter_description.html %}
 
 {% include minitoc.html %}
+
+{% include ads.html %}

@@ -92,6 +92,8 @@ Following Street’s advice, I walked along the Lake Union coastline from Gas Wo
 With these positive experiences, I thought walking could be my new hobby. And if I spent two hours a day outside, engaged in physical activity, it might counter the constant indoor sitting in front of a screen. It might provide just the right balance to a technology career. I kept this two-hour-a-day walking habit up for a couple of weeks.
 
 
+{% include ads.html %}
+
 ## Turning points {#turning-points}
 
 Despite my initial walking success, I soon hit a snag. First, walking didn’t seem to do much for me physically. Despite the praised health benefits of walking, I didn’t feel my legs rejuvenated as before. The biomes in the mud didn't penetrate under my skin (or something). In fact, I started feeling metatarsal pain in the ball of my foot from a previous toe ligament injury.

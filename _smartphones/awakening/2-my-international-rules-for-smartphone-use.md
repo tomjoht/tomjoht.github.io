@@ -26,6 +26,8 @@ In Cal Newport’s _Digital Minimalism_, one of Newport’s primary goals is to 
 For example, we might start out trying to work on a novel but soon end up watching funny public freakout videos. We might want to send a message to a family member and then find ourselves scanning news feeds for an hour. We might try to learn about new events going on in the city only to find that we get pulled onto Amazon buying things we don’t need. In these cases, technology hijacks our intent and sends us on a wayward path to fulfill someone else’s intent—to accrue viewing time, product purchases, or time on page.
 
 
+{% include ads.html %}
+
 ## Making your own rules {#making-your-own-rules}
 
 Newport recognizes that intentionality can involve various strategies for different people, job types, roles, and needs. There’s not a one-size-fits-all intentional strategy. For example, he doesn’t say everyone should abandon smartphones entirely, but instead says things like, look at your goals and determine how your smartphone might support those goals. For example, few people have a goal of mindlessly scrolling social media sites with every second of their spare time, but maybe they want to stay updated about news. Well, you can probably set a rule for yourself of 20 minutes of desktop-based viewing time a day (enforced by Freedom.to), or maybe even a print-based news source, such as _The Economist_, as Rolf Dobelli says. In contrast, the same rule might not work for others. To support more of an intentional use of technology, Newport recommends that people _develop their own philosophy_ about how they will use technology and why. 

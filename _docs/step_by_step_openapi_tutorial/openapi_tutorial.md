@@ -19,3 +19,5 @@ If you're a beginner or want a visual editor, check out the [Getting started tut
 
 
 {% include minitoc.html %}
+
+{% include ads.html %}

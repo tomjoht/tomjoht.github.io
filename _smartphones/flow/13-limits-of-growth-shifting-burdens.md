@@ -102,6 +102,8 @@ Perhaps like Crawford, my desire to watch Netflix was an expression of the desir
 Unlike Crawford, I work in a corporate job with many tasks and activities. Add to this the many honey-do’s and family errands, and my own time is pretty limited. I’m not in the business of deciding what to do all day, so it’s difficult to see watching Netflix as a desire to release control and desubjectivize myself into a death-like trance. Also, I like being in control, whether it’s driving, leading documentation projects, organizing the garage, or even simple tasks, like arranging the contents of a drawer.
 
 
+{% include ads.html %}
+
 ## **Distraction as an addiction** {#distraction-as-an-addiction}
 
 One narrative commonly touted in this literary genre is technology’s addictiveness. The common narrative is that today’s technology, with its data-enriched algorithms and extreme targeting, exploits our psychological vulnerabilities as addictive as a drug. This notion is one Crawford returns to frequently when talking about attention in the age of technology. Crawford writes:

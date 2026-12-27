@@ -76,6 +76,8 @@ The fragmentation of my focus affected my work productivity as well. Documenting
 In the process of responding to chats, emails, news, and attending meetings, I filled time without making much progress on the documentation. They would trick me into thinking I was completing something without actually accomplishing anything.
 
 
+{% include ads.html %}
+
 ## Stop reading the news {#stop-reading-the-news}
 
 In my reading about the attention economy, I also started reading _Stop Reading the News_, by Rolf Dobelli, and realized that news itself (the staple of social media feeds anyway) might not be worth reading much. Whereas Hari and Newport focus more on trivial, short-form content that users skim as they scroll infinitely along social media sites (from Twitter, Facebook, Reddit, etc.), Dobelli gets more into the substance of news itself (or lack of substance). News focuses on everything that’s terrible or attention-getting in the world and lays it on you, story after story.

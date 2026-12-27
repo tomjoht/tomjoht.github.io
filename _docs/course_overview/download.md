@@ -36,3 +36,5 @@ margin-top: 20px;
 i.fa {margin-right: 12px;}
 
 </style>
+
+{% include ads.html %}

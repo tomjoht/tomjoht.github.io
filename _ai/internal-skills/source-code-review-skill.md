@@ -21,3 +21,4 @@ There are several steps for getting a handle on source code comments using skill
 
 1. Add yourself as a Cc to any changelists that engineers make in the code repositories you support.
 
+{% include ads.html %}

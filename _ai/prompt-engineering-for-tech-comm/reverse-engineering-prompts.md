@@ -9,6 +9,9 @@ last-modified: 2024-03-07
 order: 5
 rebrandly: https://idbwrtng.com/reverse-engineering-prompts
 ---
+
+{% include older_ai_note.html %}
+
 {% comment %}
 {% include coffeeshopbook.html %}
 {% endcomment %}

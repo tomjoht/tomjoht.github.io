@@ -103,3 +103,5 @@ Williams, James. _Stand Out of Our Light: Freedom and Resistance in the Attentio
 Wilmer, Henry H., Lauren E. Sherman, and Jason M. Chein. “Smartphones and cognition: A review of research exploring the links between mobile technology habits and cognitive functioning.” _Frontiers in Psychology_ 8 (2017): 605. [https://www.frontiersin.org/articles/10.3389/fpsyg.2017.00605/full](https://www.frontiersin.org/articles/10.3389/fpsyg.2017.00605/full)
 
 “Your Brain on Books: 10 Things That Happen to Our Minds When We Read.” _Open Education Database._ Retrieved Oct 23, 2022. [https://tinyurl.com/5n92p9w4](https://tinyurl.com/5n92p9w4)
+
+{% include ads.html %}

@@ -10,6 +10,9 @@ last-modified: 2024-07-28
 order: 4
 rebrandly: https://idbwrtng.com/populating-documentation-templates
 ---
+
+{% include older_ai_note.html %}
+
 {% comment %}
 {% include coffeeshopbook.html %}
 {% endcomment %}

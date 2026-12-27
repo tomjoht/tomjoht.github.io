@@ -11,6 +11,8 @@ order: 6
 rebrandly: https://idbwrtng.com/prompt-engineering-source-material-context
 ---
 
+{% include older_ai_note.html %}
+
 One of the most successful strategies for using AI is to pass in an abundance of source material that can augment and inform the AI's responses. In this tutorial, I cover strategies for gathering this material, including what types of documents to look for, optimal ordering, pitfalls to look out for such as outdated or slanted information, and more.
 
 {% if site.format == "web" %}

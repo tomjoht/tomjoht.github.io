@@ -17,3 +17,5 @@ The greatest outcome of my basic phone experiment was to rekindle interest and e
 Start reading [Chapter 1: The awakening](/smartphones/awakening.html).
 
 {% include coffeeshopbook-smartphones.html %}
+
+{% include ads.html %}

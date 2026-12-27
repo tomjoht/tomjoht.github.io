@@ -14,6 +14,8 @@ redirect_from:
 - /learnapidoc/ai-tools-build-publish-api-docs.html
 ---
 
+{% include older_ai_note.html %}
+
 {% comment %}
 {% include coffeeshopbook.html %}
 {% endcomment %}

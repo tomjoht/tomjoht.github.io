@@ -1,36 +1,41 @@
 ---
 title: "A 2027 roadmap for technical writers: designing docs and products for agents"
 permalink: /blog/2027-roadmap-docs-for-agents
-date: 2026-12-06
+date: 2026-12-27
 categories:
 - ai
 keywords: 2027 roadmap, technical writing, designing docs for agents, agent readability, agent skills, agent analytics, task-outcome evals, share of model, product friction loop, MCP chunking, llms.txt
 rebrandly: https://idbwrtng.com/2027-roadmap-docs-for-agents
 description: "A three-phase roadmap for technical writers heading into 2027, adapted from a recent presentation. Phase 1 uses agent skills to compress routine doc maintenance, Phase 2 focuses on designing and testing documentation for coding agents alongside human developers and non-technical builders, and Phase 3 feeds recurring agent friction back into product design to earn share of model."
 image: 2027-roadmap-docs-for-agents-napkin-thumb.jpg
-published: false
 ---
 
 * TOC
 {:toc}
 
+{{site.data.alerts.note}}This post is adapted from a presentation I gave recently. I converted the transcript into a blog post using AI and edited it for general readers. For the longer narrative version of these ideas, see <a href="/blog/path-to-reinventing-tech-comm-career">A three-phase path to reinventing the tech comm career</a> and <a href='/blog/tech-comm-predictions-for-2027'>Tech comm predictions for 2027</a>; this post focuses on the concrete 2027 roadmap, audit checklist, and measurement stack.{{site.data.alerts.end}}
+
 With 2026 wrapping up, I keep thinking about where I should put my energy next year. If AI tools can already draft my release notes, summarize engineering changes, and clean up reference pages, what work is worth spending my time on? And if I only use AI to do the same traditional documentation tasks faster, where does that road lead?
 
-From my own experience this year, simply doing the traditional tech writer job faster tends to stretch me across more and more products while routine authoring loses value. I've settled on a three-phase roadmap for where I see technical writing heading in 2027 (at least the paths I want to go down), adapted from a presentation I gave recently:
+From my own experience this year, simply doing the traditional tech writer job faster tends to stretch me across more and more products while routine authoring loses value. I've settled on a three-phase roadmap for where I see technical writing heading in 2027 (at least the paths I want to go down):
 
 1. **Automate routine doc work** so I reclaim bandwidth each week.
-2. **Design documentation for coding agents** so they succeed when building with our product (this is where I want to spend most of 2027).
-3. **Feed agent friction back into product design** so agents choose our product on merit.
+2. **Design documentation for coding agents** so they succeed when building with a product (this is where I want to spend most of 2027).
+3. **Feed agent friction back into product design** so agents choose a product on merit.
 
 <figure><img style="max-width: 650px" src="{{site.media}}/2027-roadmap-docs-for-agents-napkin.jpg" alt="Black-and-white napkin sketch showing the three-phase 2027 roadmap for technical writers: automating routine doc work from 5 days to 1, designing and testing docs for agents, and feeding friction back into product merit" /><figcaption>A three-phase roadmap for 2027: automate routine doc maintenance, spend the reclaimed time designing docs for agents, and route recurring agent friction back into product fixes.</figcaption></figure>
 
 ## Phase 1: Automate routine doc work
 
-Most of my 2026 went into Phase 1. I found that reusable agent skills can compress recurring doc maintenance from a full five-day week down to a day or two, which frees up the rest of my week for Phase 2. For example, I use skills to generate release notes and breaking-change checks straight from code diffs. I turn rough SME notes and API specs into publishable drafts, and I run scheduled checks on incoming API source code changes to stage review comments before release.
+Most of my 2026 went into Phase 1. I found that [reusable agent skills](/ai/skills.html) can compress a full week of recurring doc maintenance down to two or three days, which frees up the rest of the week for Phase 2. For example, I use skills to generate release notes and breaking-change checks straight from code diffs. I turn rough SME notes and API specs into publishable drafts, and I run scheduled checks on incoming API source code changes to stage review comments before release.
 
-In other words, routine drafting is getting pretty close to a commodity, and compressing that work buys me time for harder problems that automated drafting won't solve. However, I don't think technical writers disappear from traditional docs. Someone still has to own governance, consistency, and accuracy, because docs without an owner tend to decay into an outdated wiki fairly quickly.
+<figure><img style="max-width: 650px" src="{{site.media}}/2027-roadmap-phase1-automate-v2.jpg" alt="Pop-art silkscreen illustration of a retro robot typing routine documents at a desk while a human writer leans back in a chair with a mug of coffee thinking about bigger ideas" /><figcaption>Phase 1: Compressing routine documentation maintenance to two or three days a week with reusable agent skills.</figcaption></figure>
+
+In other words, routine drafting is getting pretty close to a commodity, and compressing that work buys me time for harder problems that automated drafting won't solve. That said, there's a real risk in compressing too aggressively: if you automate yourself completely out of day-to-day product documentation, you can start losing your subject-matter expertise (a tension I explore in more detail in [Tech comm predictions for 2027](/blog/tech-comm-predictions-for-2027)). Technical writers still need to stay close enough to the product to own governance, consistency, and accuracy, because docs without an owner tend to decay into an outdated wiki fairly quickly.
 
 ## Phase 2: Design docs for an "alien" audience
+
+<figure><img style="max-width: 650px" src="{{site.media}}/2027-roadmap-phase2-agent-docs.jpg" alt="Pop-art silkscreen illustration of a retro robot wearing glasses inspecting modular document cards and building blocks with a magnifying glass" /><figcaption>Phase 2: Designing modular, structured documentation for coding agents that read in isolated chunks.</figcaption></figure>
 
 Phase 2 is where I plan to spend most of 2027, and where I think technical writers more broadly should focus. Public traffic reports across several documentation platforms all point in the same direction:
 
@@ -38,7 +43,7 @@ Phase 2 is where I plan to spend most of 2027, and where I think technical write
 - **Fern:** Its [State of Docs](https://buildwithfern.com/post/state-of-docs) report measured 51.7% AI traffic in September 2026 across a consistent cohort of 90 sites, up from 13.5% in January.
 - **DeveloperHub:** Its [AI Docs Report for 2026](https://developerhub.io/reports/ai-docs-report-2026) found that 39% of readers from July to October 2026 were AI (30% crawlers and 9% live assistants).
 
-Each platform counts requests a little differently, of course. Even so, it's clear that coding agents are already a primary audience for developer docs.
+Each platform counts requests a little differently, of course. Even so, it's clear that AI agents and crawlers are already a primary audience for developer docs.
 
 The trouble is that agents don't read anything like humans do. MCP servers and RAG pipelines pull isolated chunks instead of full pages, so a warning banner or deprecation note at the top of a page rarely carries down to a section halfway down the file. Long pages can also get cut off or summarized mid-fetch by smaller models, which means details near the bottom vanish without an error.
 
@@ -73,34 +78,32 @@ Metrics alone don't tell me how to fix a page, so I pair them with a continuous 
 3. **Fix the docs:** Draft edits grounded in the actual API source and review them before publishing.
 4. **Verify with evals:** Re-run the paired evals against the updated Markdown to confirm the fix worked.
 
-One thing I've learned from running these replays is that you can't trust an agent's own explanation of why it failed. Agents are unreliable narrators and will often invent a plausible excuse or blame the wrong step. Because of that, I rely on tool traces and build outcomes instead of an agent's self-report.
+One thing I've learned from running these replays is that you can't trust an agent's own explanation of why it failed. For example, when I run my own test prompts in a coding agent and ask the agent to write a build log summarizing what happened, that summary doesn't always match the actual tool-call history. The agent might smooth over retries, blame the wrong step, or invent a plausible reason for a failure. Because of that, I rely on raw tool traces and build outcomes instead of an agent's self-report.
 
 ### Balancing three audiences at once
 
 Of course, none of this means abandoning human readers. Alongside coding agents and experienced developers, a third group is growing fast. More people without a coding background are using AI tools to build apps.
 
-When their agent stalls on project setup, authentication, billing, or console steps, these builders open the docs themselves and hit terminology a veteran engineer takes for granted. Good docs in 2027 will probably have to serve all three audiences on the same site without splitting everything into separate silos.
+When their agent stalls on project setup, authentication, or account configuration, these builders open the docs themselves and hit terminology a veteran engineer takes for granted. Onboarding and configuration topics are often the hardest to simplify because the underlying workflows are complex. Good docs in 2027 will probably have to serve all three audiences on the same site without splitting everything into separate silos.
 
 ## Phase 3: Design products so agents choose them
 
-Once an agent can read my docs and build with an API, a harder question comes up. Why did the agent pick our product in the first place? Or why did it skip us and reach for a competitor?
+<figure><img style="max-width: 650px" src="{{site.media}}/2027-roadmap-phase3-product-merit.jpg" alt="Pop-art silkscreen illustration of a mechanical robot hand picking a standout geometric tin off a shelf of colorful tins" /><figcaption>Phase 3: Feeding recurring agent friction back into product improvements so agents pick the product on merit.</figcaption></figure>
+
+Once an agent can read the docs and build with an API, a harder question comes up. Why did the agent pick one product in the first place? Or why did it skip a product and reach for a competitor?
 
 More teams are tracking "share of model" by running unbranded prompts across Gemini, ChatGPT, Claude, and Perplexity to see which tools models recommend for an open-ended task. When a product doesn't show up, the first instinct I see is to reach for SEO or generative engine optimization (GEO) tactics.
 
-Public evidence makes me skeptical that SEO tricks will go very far here. In an [Ahrefs study of ChatGPT query fan-out](https://ahrefs.com/blog/query-fan-out-chatgpt/), only 14.4% of 66.6 million free, logged-out responses even contained web search fan-out queries. Most of the time, the model answered straight from memory.
+Public evidence makes me skeptical that SEO tricks will go very far here. In an [Ahrefs study of ChatGPT query fan-out](https://ahrefs.com/blog/query-fan-out-chatgpt/), only 14.4% of 66.6 million free, logged-out responses even contained web search fan-out queries. In other words, most of those responses didn't involve any of these extra search queries.
 
 Even when a model does pull live search results, it doesn't always follow them. In [research on LLM knowledge conflicts](https://arxiv.org/abs/2305.13300) (arXiv:2305.13300v4), models followed clean, consistent external evidence, but when search results were mixed, they showed strong confirmation bias toward what they already remembered from training. In other words, SEO might help at the margin when a model is unsure, yet I doubt it often overrides training priors.
 
-Instead, I think durable share of model comes from product merit. While replaying agent build sessions, I keep seeing the same walls push agents toward simpler open-source options. Common culprits include missing client SDKs (like no browser library, forcing raw REST workarounds), limited sandbox keys that skip key endpoints, CORS blocks, or heavy billing and API key setup.
+Instead, I think durable share of model comes from product merit. While replaying agent build sessions, I keep seeing friction push agents toward simpler open-source alternatives. Common culprits across developer platforms include missing or incomplete SDKs, restrictive free tiers, extra authentication hurdles, or clunky local setup.
 
 That puts technical writers in a good spot to run a product intelligence loop alongside the doc loop. When an agent stalls on a build, I can check the actual API behavior to rule out hallucinations, separate doc bugs from real product gaps, and track which gaps keep showing up. Handing those vetted patterns to product managers gives writers a useful voice in product decisions.
 
-## Open questions for 2027
+## Where I'm starting in 2027
 
-Putting these three phases together gives me a rough map for the year ahead. Phase 1 frees up the time, Phase 2 takes most of my energy, and Phase 3 ties doc work back to product quality. Still, I'm left with a few open questions as I try to put this into practice:
+Putting these three phases together gives me a rough map for the year ahead. Phase 1 frees up the time, Phase 2 takes most of my energy, and Phase 3 ties doc work back to product quality.
 
-- Once I've automated most of my routine doc work, should designing docs for agents become my main focus in 2027?
-- How can we test doc-design advice with repeatable experiments instead of relying on vendor claims?
-- How do I serve coding agents, veteran developers, and non-technical builders cleanly on the same site?
-
-For a longer narrative version of these ideas (including how I compressed five days of routine doc work into one), see [A three-phase path to reinventing the tech comm career](/blog/path-to-reinventing-tech-comm-career). If you're wrestling with any of these same shifts on your own docs team, I'd be curious to hear how you're approaching 2027.
+My first priority in early 2027 is moving from theory to repeatable experiments in Phase 2: getting basic agent analytics and paired evals running so I can test doc-design advice instead of taking vendor claims at face value. The hardest open problem I'm still working through is how to serve coding agents, experienced developers, and non-technical builders cleanly on the same site without making the docs worse for one of those groups. If you're working through similar shifts on your own docs team, I'd be curious to hear how you're approaching 2027.

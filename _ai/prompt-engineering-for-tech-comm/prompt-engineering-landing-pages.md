@@ -10,6 +10,8 @@ order: 14
 rebrandly: https://idbwrtng.com/prompt-engineering-landing-pages
 ---
 
+{% include older_ai_note.html %}
+
 We constantly hear that AI will free us up to work on more complex, strategic tasks. One of those tasks is building a landing page for docs. Why is this task difficult? Landing pages require the following:
 
 * Familiarity with the entire doc set, not just one part of it.

@@ -106,6 +106,8 @@ The console also supports multiple security schemes simultaneously, which is use
 
 One implementation note worth flagging: if the Try It! button isn't appearing on your published reference, the usual cause is that either the server variable or the server URL isn't correctly defined in your OpenAPI spec. The console requires both.
 
+{% include ads.html %}
+
 ## Inbound Webhooks Contracts
 
 If your API sends webhooks (server-to-client push events) alongside its request-response endpoints, Document360 imports webhook definitions from OpenAPI 3.1 specs and renders them alongside your regular endpoints, distinguished by a webhook icon. The payload schema and example are shown the same way as regular endpoint request bodies.

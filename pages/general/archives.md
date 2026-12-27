@@ -3,6 +3,14 @@ title: Archives
 permalink: /archives/
 myarchives:
 
+- title: 2027
+  url: /archives-2027/
+- title: 2026
+  url: /archives-2026/
+- title: 2025
+  url: /archives-2025/
+- title: 2024
+  url: /archives-2024/
 - title: 2023
   url: /archives-2023/
 - title: 2022
@@ -49,3 +57,4 @@ The following are an archive of my posts by year, as well as posts by tag. I've 
 * [{{item.title}}]({{item.url}})
 {% endfor %}
 
+{% include ads.html %}

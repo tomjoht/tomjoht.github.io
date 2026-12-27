@@ -10,6 +10,8 @@ order: 9
 rebrandly: https://idbwrtng.com/prompt-engineering-release-notes
 ---
 
+{% include older_ai_note.html written="in 2024 and updated in 2025" %}
+
 Most technical writers create release notes for the APIs they support. For me, for most of my career, this has meant tracking down engineers to understand upcoming changes, and then trying to unravel cryptic engineering-written notes and other links. One day, I realized I could skip much of that work and find most changes myself by analyzing file diffs from version control with AI tools.
 
 This guide provides a detailed workflow for this process. The core strategy is to first identify API changes by comparing file differences (diffs) between releases, then use an AI assistant like Gemini to interpret these changes, enrich them with high-level feature context, and verify the final output for accuracy.
@@ -109,6 +111,8 @@ The diffs tell you *what* changed, but not *why*. Now, connect the technical cha
 2.  **Consult the roadmap**: If your team maintains a roadmap, find the official descriptions for the features. Using this wording ensures consistency.
 
 3.  **Consolidate information**: Gather all this context into a single reference document. This information will help you corroborate and supplement the details generated from the file diffs. You might find discrepancies, confirming that a feature you found in the diffs is significant or, conversely, that a planned feature didn't actually make it into the release.
+
+{% include ads.html %}
 
 ## Step 4: Enrich the draft with feature stories
 

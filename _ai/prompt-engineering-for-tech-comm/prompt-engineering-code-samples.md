@@ -10,6 +10,9 @@ last-modified: 2024-09-29
 order: 12
 rebrandly: https://idbwrtng.com/prompt-eng-code-samples
 ---
+
+{% include older_ai_note.html %}
+
 {% comment %}
 {% include coffeeshopbook.html %}
 {% endcomment %}
@@ -61,6 +64,8 @@ The response was mixed. Of the 8 bugs, about half the engineers accepted the bug
 What about the others? One team said they're understaffed for this effort, another said the API is changing in the next few weeks and so we should hold off until the changes are in. But by and large, the responses have been positive and suggest that the AI-assisted code provides enough of a starting point to help jump-start this process.
 
 The process isn't too unlike asking an engineer for help with docs. If you ask an engineer to write an overview for their API, chances are they'll be too overwhelmed to start. But give them a draft and ask them to edit it or use it as a starting point, and you'll have much more success. If AI can help provide this starting point for engineers with code samples, then it's a huge advantage in helping engineers contribute to documentation.
+
+{% include ads.html %}
 
 ## Points to ponder
 

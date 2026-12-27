@@ -17,3 +17,5 @@ Beside [my podcasts](/podcasts/), here are some technical writing podcasts focus
 </div>
 
 If you have a techcomm podcast you'd like to recommend, [let me know](/contact/) and I'll add it here.
+
+{% include ads.html %}

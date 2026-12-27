@@ -71,4 +71,4 @@ The immediate step for technical writers is straightforward: review the landing 
 
 <hr/>
 
-*Continue to the next chapter: [From logs to doc improvements](/ai/from-logs-to-improvements.html), which describes a machine for turning AI chat logs into strategic doc improvements.*
+*Continue to the next chapter: [Feedback loops for improving docs](/ai/from-logs-to-improvements.html), which describes a machine for turning AI chat logs into strategic doc improvements.*

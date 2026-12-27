@@ -1,5 +1,5 @@
 ---
-title: "From logs to doc improvements"
+title: "Feedback loops for improving docs"
 permalink: ai/from-logs-to-improvements.html
 keywords:
 sidebar: sidebar_skills

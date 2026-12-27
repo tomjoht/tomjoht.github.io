@@ -11,6 +11,8 @@ redirect_from:
 - /learnapidoc/ai.html
 ---
 
+{% include older_ai_note.html subject="Most of this course" %}
+
 {% comment %}
 {% include coffeeshopbook.html %}
 {% endcomment %}
@@ -18,6 +20,8 @@ redirect_from:
 {% include chapter_description.html %}
 
 {% include minitoc.html %}
+
+{% include ads.html %}
 
 <hr/>
 

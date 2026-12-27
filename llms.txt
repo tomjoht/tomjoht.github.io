@@ -27,7 +27,7 @@ Content is authored in Markdown and published with Jekyll. Everything is free to
 - [Home / latest blog posts]({{ site.url }}/): Reverse-chronological list of recent posts
 - [About Tom Johnson]({{ site.url }}/aboutme/): Background, career, and what this blog covers
 - [Documenting APIs course]({{ site.url }}/learnapidoc/): A 17-chapter course on writing API documentation, with hands-on activities
-- [AI courses hub]({{ site.url }}/ai/index.html): Three self-contained courses on AI and technical communication
+- [AI courses hub]({{ site.url }}/ai/index.html): Course on agent skills, product skills, and feedback loops for improving docs
 - [Series index]({{ site.url }}/series/): Multi-part post series grouped by topic
 
 ## Documenting APIs course
@@ -39,15 +39,15 @@ A free, book-length course on API documentation for technical writers and engine
 
 ## AI and technical communication
 
-Three self-contained courses. They don't build on each other. Written at different times, tracking the field's progression: use cases (2023), prompt engineering (2024), agent skills (2025-2026).
+The current course is agent skills (2026), which has three chapters: agent skills, product skills, and feedback loops for improving docs. Two older courses, prompt engineering (mostly 2024) and use cases (2023), are still available but reflect the tools of their time.
 
-- [AI courses hub]({{ site.url }}/ai/index.html): Overview of all three courses and how they fit together
+- [AI courses hub]({{ site.url }}/ai/index.html): Overview of the three chapters in the agent skills course
 - [AI Book Club]({{ site.url }}/ai-book-club/): Notes and discussion on books about AI
 - [All AI-related blog posts]({{ site.url }}/category-ai/): Dated posts on AI and tech comm
 
 ### Course: Agent skills
 
-Building reusable instruction files that program an AI agent to handle repeatable documentation tasks. Includes a chapter on product skills — skills that route AI agents through your product's docs — and a chapter on turning AI chat logs into doc improvements.
+Building reusable instruction files that program an AI agent to handle repeatable documentation tasks. Includes a chapter on product skills — skills that route AI agents through your product's docs — and a chapter on feedback loops that turn AI chat logs into doc improvements.
 {% for folder in skills.folders %}{% for item in folder.folderitems %}
 - [{{ item.title | replace: "&mdash;", "—" | replace: "&ndash;", "–" | replace: "&amp;", "&" | replace: "&#39;", "'" | replace: "&quot;", '"' }}]({{ item.jurl | prepend: site.url }})
 {%- endfor %}{% endfor %}

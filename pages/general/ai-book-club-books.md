@@ -29,3 +29,5 @@ This gallery collects all 19 books the [AI Book Club](/ai-book-club/) read betwe
   </li>
   {% endfor %}
 </ul>
+
+{% include ads.html %}

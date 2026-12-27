@@ -11,6 +11,8 @@ order: 11
 rebrandly: https://idbwrtng.com/prompt-engineering-entire-doc-set-prompts
 ---
 
+{% include older_ai_note.html %}
+
 {% comment %}
 {% include coffeeshopbook.html %}
 {% endcomment %}

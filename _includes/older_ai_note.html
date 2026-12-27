@@ -1,0 +1,8 @@
+{%- comment -%}
+Note at the top of the older AI course pages (prompt engineering and use cases).
+The year comes from the page's last-modified date. To override it, pass the text:
+  {% raw %}{% include older_ai_note.html written="in 2024 and updated in 2025" %}{% endraw %}
+On a course landing page, pass subject="Most of this course" to change "This page."
+{%- endcomment -%}
+{%- assign noteYear = page.last-modified | date: "%Y" -%}
+<div class="alert alert-info" role="alert"><i class="fa fa-info-circle"></i> <b>Note:</b> {{ include.subject | default: "This page" }} was written {% if include.written %}{{ include.written }}{% else %}in {{ noteYear }}{% endif %}, so some details about AI tools might be out of date. For newer material, see the <a href="/ai/skills.html">Agent skills course</a>.</div>

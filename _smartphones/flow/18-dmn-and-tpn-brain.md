@@ -85,6 +85,8 @@ I also asked my colleague the other week what catalysts she used to get into tas
 
 I felt that the ability to activate the TPN was one of the keys to unlocking productivity. If I could sustain my energy toward my goals, especially getting in TPN mode early and staying there, I knew I’d be unstoppable.
 
+{% include ads.html %}
+
 ## VAST {#vast}
 
 Hallowell and Ratey published their seminal book _Driven to Distraction_ in 1994. In that book, they raised awareness and understanding of ADHD in major ways (even though ADD had been observed since 1902). In _ADHD 2.0_, the authors assess what’s changed over the last 30 years in the ADHD field and catch up on the topic. Among the list of what’s new is something they call “variable attention stimulus trait” (VAST), which is brought on by “modern life.” When people describe their behavior as “so ADD” or describe themselves as having short attention spans but don’t have diagnosed ADHD, Hallowell and Ratey call this VAST. The authors write:

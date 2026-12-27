@@ -8,6 +8,9 @@ path1: ai/prompt-engineering.html
 last-modified: 2024-07-28
 order: 3
 ---
+
+{% include older_ai_note.html %}
+
 {% comment %}
 {% include coffeeshopbook.html %}
 {% endcomment %}

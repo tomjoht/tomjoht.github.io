@@ -9,6 +9,8 @@ last-modified: 2024-02-13
 order: 1
 ---
 
+{% include older_ai_note.html subject="Most of this course" %}
+
 {% comment %}
 {% include coffeeshopbook.html %}
 {% endcomment %}
@@ -16,6 +18,8 @@ order: 1
 {% include chapter_description.html %}
 
 {% include minitoc.html %}
+
+{% include ads.html %}
 
 <hr/>
 

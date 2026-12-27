@@ -9,6 +9,9 @@ last-modified: 2024-06-25
 order: 10
 rebrandly: https://idbwrtng.com/automating-linking
 ---
+
+{% include older_ai_note.html %}
+
 {% comment %}
 {% include coffeeshopbook.html %}
 {% endcomment %}

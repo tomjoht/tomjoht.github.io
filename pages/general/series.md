@@ -74,3 +74,5 @@ The following are a list of series-based posts that I've written. Each series ha
 {% for item in page.myseries %}
 * [{{item.title}}]({{item.url}})
 {% endfor %}
+
+{% include ads.html %}

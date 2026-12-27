@@ -11,3 +11,18 @@ margin-bottom: 20px
   border-radius: 6px; // matches #myBio and the footer ad card
   overflow: hidden;
 }
+
+
+// Prompt in the body of posts and course pages (newsletter_prompt.html)
+.newsletterPrompt {
+  clear: both;
+  max-width: 850px;
+  margin: 10px 0 30px;
+  padding: 18px 22px;
+  background: aliceblue; // matches #myBio
+  border-radius: 6px;
+}
+
+.newsletterPrompt p {
+  margin: 0 0 12px;
+}

@@ -10,6 +10,9 @@ last-modified: 2024-03-02
 order: 8
 rebrandly: https://idbwrtng.com/
 ---
+
+{% include older_ai_note.html %}
+
 {% comment %}
 {% include coffeeshopbook.html %}
 {% endcomment %}

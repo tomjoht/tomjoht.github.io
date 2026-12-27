@@ -14,6 +14,8 @@ redirect_from:
 - /learnapidoc/docapis_ai_language_advice.html
 ---
 
+{% include older_ai_note.html %}
+
 {% comment %}
 {% include coffeeshopbook.html %}
 {% endcomment %}

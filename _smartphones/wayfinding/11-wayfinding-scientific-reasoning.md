@@ -43,6 +43,8 @@ When you're problem solving, you’re paying close attention to detail and makin
 I’ve spent days looking at maps, then exploring areas in experiential ways, taking note of the widths of bike paths, the inclines or declines, traffic congestion, stop-and-go momentum with lights, and more. Then I take this feedback and adjust my routes and plans. Does this attempt to find optimal bike routes qualify as wayfinding? Does it involve enough decision-making, experimentation, imagination, logical inferences from signs, feedback loops, and other judgements to cause my hippocampus and prefrontal cortex to come alive? It’s certainly using more of my brain than following GPS turn by turn.
 
 
+{% include ads.html %}
+
 ## Keeping the wayfinding mindset fresh {#keeping-the-wayfinding-mindset-fresh}
 
 With wayfinding, one danger is that once you find a route, that route becomes a habit. When you no longer use your spatial reasoning and deductive powers to wayfind, your hippocampus no longer gets used. The caudate nucleus instead encodes the path as an automated habit. O’Connor says when this happens, “autopilot takes over. You see the white building, it acts as a stimulus and triggers a response to turn left to get to the bakery” (263).

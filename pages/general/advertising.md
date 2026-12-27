@@ -2,14 +2,16 @@
 title: Advertising
 permalink: /advertising/
 type: page
-last-modified: 2026-08-22
+last-modified: 2026-12-27
 ---
 
 <img style="float:right; padding-left:15px; max-width: 300px;" src="{{site.media}}/youradhere.svg" alt="advertising on I'd Rather Be Writing"/>
 
 I'd Rather Be Writing (idratherbewriting.com) is one of the most popular sites where technical writers and engineers go to stay updated with the latest technical writing news, trends, and information in the industry, especially [API documentation](/learnapidoc/). I can help increase your product or service's visibility more than any other technical writing site online.
 
-During the calendar year of 2025, idratherbewriting.com had 454,036 page views, or about 1,244 page views a day. Two things are worth knowing about that number. First, traffic here tracks how often I publish more closely than it tracks anything else, and I posted less in 2025 than in previous years. Second, the decline has been concentrated almost entirely in drive-by organic search; sessions from everywhere else &mdash; direct visits, the newsletter, LinkedIn, and links from other sites &mdash; are up 63% since 2021 and down only 6% since 2023. The readers who show up because they know the site are still here. For details about site metrics, audience, and popular content, see <a href="/analytics">Site analytics</a>.
+From January 1 through December 26, 2026, idratherbewriting.com had 523,374 page views. However, about 98,000 of those came from Singapore and China, and most of them were probably bots. Without those two countries, the site had 425,614 page views, or about 1,180 a day. That's about the same as in 2025, but the total time people spent reading fell 18%.
+
+Traffic is also much lower than it was a few years ago. Visits from search engines have fallen about 90% since 2022, and fewer regular readers are coming back too. AI tools that answer questions directly are probably a major reason for the drop in search. On the other hand, visits from LinkedIn more than doubled in 2026, from 6,318 to 14,221, and the newsletter has about 7,200 subscribers. For details about site metrics, audience, and popular content, see <a href="/analytics">Site analytics</a>.
 
 The following sections describe the advertising spaces and options.
 
@@ -74,7 +76,7 @@ Inline ads include one 250px x 150px graphic and a link to an article. The inlin
 
 Here are more details about inline ads:
 
-* Inline ads receive approximately 430 clicks per year. 
+* Inline ads receive approximately 36 clicks per month, or around 430 per year. For how I counted these, see [How many clicks can I expect?](#expected_clicks)
 * Each ad block can contain a maximum of six ads. Within the ad block, the ads randomly rotate positions each time the page refreshes. There is no specific hierarchy to ads in the inline ads.
 * Your graphic format can be PNG, JPG, or SVG, but not an animated GIF. 
 * Send the graphic at 500 x 300 pixels. I constrain it to half that size on the page (250 x 150), but supplying the larger file means the ad stays sharp on high-resolution screens rather than looking soft. (As a tip, keep text readable at a glance, especially at this size.) 
@@ -93,7 +95,7 @@ Sidebar ads include a graphic sent at 500 x 300px and displayed at 250 x 150px, 
 
 Sidebar ads have all of the same details as inline ads except they appear in the sidebar rather than inline in the post or page. 
 
-Sidebar ads receive approximately 45 clicks per month, or around 540 per year. That figure is measured, not estimated: it comes from a sidebar ad that ran over four months in 2026, which collected 181 clicks. Worth noting that this is *higher* than the click rate I recorded back when the site had roughly three times the page views &mdash; falling page views have not meant falling ad clicks. The visitors who dropped away were mostly one-off search arrivals who read a paragraph and left, rather than the regular readers who actually click on ads. 
+Sidebar ads receive approximately 50 to 60 clicks per month, or around 600 to 700 per year if that rate holds. For how I counted these, see [How many clicks can I expect?](#expected_clicks)
 
 The sidebar ads appear after any sidebar navigation links. For example, for the [API doc course](/learnapidoc/), the sidebar ads appear after the page navigation in the left. On the blog, if there's a series, such as this [series on trends](/trends/trends-to-follow-or-forget-intro.html), the sidebar ads appear below the page navigation.
 
@@ -110,10 +112,10 @@ These posts can provide more visibility than other forms of advertising. A popul
 Here are a few examples:
 
 * [Getting started tutorial: Using Stoplight Studio to create an OpenAPI specification document](/learnapidoc/pubapis_openapis_quickstart_stoplight.html). This post received 14,800 page views in 2022.
-* [Redocly tutorial -- authoring and publishing API docs with Redocly's command-line tools](/learnapidoc/pubapis_redocly.html). This post received 3,566 page views in 2022.
-* [Using Oxygen XML with docs-as-code workflows](/learnapidoc/pubapis_oxygenxml.html). This post received 9,326 page views in 2022.
+* [Redocly tutorial -- authoring and publishing API docs with Redocly's command-line tools](/learnapidoc/pubapis_redocly.html). This post received 9,315 page views in 2022.
+* [Using Oxygen XML with docs-as-code workflows](/learnapidoc/pubapis_oxygenxml.html). This post received 1,829 page views in 2022.
 
-The number of page views depends on the popularity of the product. On the low end, you can expect about 1,500 page views. On the high-end, you can expand around 10,000 page views.
+These numbers are from 2022, when the site got about 10 times more visits from search engines. In 2026, each of these posts received fewer than 1,000 page views. A new post will probably also get fewer views than the 2022 numbers, although it depends on the popularity of the product.
 
 To write this getting started tutorial, I'll need to learn a bit about your product and play around with it. You will also need to provide a one-hour demo showing how to get started with your product.
 
@@ -126,13 +128,13 @@ Product Q&A posts are posts where I ask you about 10 questions or so and you ans
 * [Technical writing course Q&A -- 'Become a Technical Writer', with Bobby Kennedy](/blog/technical-writing-course-become-a-technical-writer-bobby-kennedy/). This post received 2,127 page views from the time it was published in 2016 until April 2023.
 * [Q&A about Xeditor -- online XML editor -- with founder Matthias Kraus](/blog/xeditor-question-and-answer/). This post received 688 page views from the time it was published in 2021 until April 2023.
 
-You can expect a Q&A post to receive anywhere from 1,500 to 3,000 page views on average over the life of the post. As people search for keywords related to your product, these posts can provide valuable, decision-making content. I also include the Q&A post in my newsletter, which I share on LinkedIn.
+You can expect a Q&A post to receive anywhere from 500 to 1,500 page views, based on the Q&A posts I published from 2023 to 2025. Most of those page views usually come in the first year. The 2016 post above received more, but that count covers about seven years, and the site got many more visits from search engines back then. After the first year, people can still find the post when they search for keywords related to your product. I also include the Q&A post in my newsletter, which I share on LinkedIn.
 
 The cost for a Q&A post is $750.
 
 ## Inline text snippets {#inline_text_snippets}
 
-Inline text snippets are short snippets of text, about 2-4 sentences in length, that appear in random positions on every page of my [API documentation course](/learnapidoc/) only. The API doc course is every page with the `idratherbewriting.com/learnapidoc`, which is only about 100+ pages, but these pages account for about 75% of all traffic (see my [site analytics](/analytics/)).
+Inline text snippets are short snippets of text, about 2-4 sentences in length, that appear in random positions on every page of my [API documentation course](/learnapidoc/) only. The API doc course is every page with the `idratherbewriting.com/learnapidoc`, which is only about 100+ pages, but these pages accounted for about 27% of page views in 2026. That percentage leaves out Singapore and China, where most of the traffic was probably bots (see my [site analytics](/analytics/#automated_traffic)).
 
 You can define up to 5 text snippets with the variety of content and links you want. Here's an example:
 
@@ -193,6 +195,18 @@ As often as you like &mdash; just send me a new graphic and I'll swap it in. In 
 **How do I track clicks on my ad?**
 
 I shorten every URL you give me with [Rebrandly](https://www.rebrandly.com/), which counts the clicks. You can check the numbers yourself at any time: right-click your ad on my site, copy the link address, add a `+` to the end of it, and open that in your browser. It takes you to a public stats page for your link showing clicks over time. You don't need a Rebrandly account, and you can check as often as you want.
+
+**How many clicks can I expect?**
+{: #expected_clicks}
+
+The following table shows the average clicks per month for ads that ran on my site from September 29 through December 26, 2026. It leaves out clicks that Rebrandly identified as bots. It also leaves out clicks from Singapore and China, where much of the traffic is probably automated.
+
+| Ad space | Ads measured | Clicks per month for each ad |
+|---|---|---|
+| Sidebar ads | 3 | 51 to 61 |
+| Inline ads | 1 | 36 |
+
+Treat these numbers as a rough guide, since clicks also depend on your product, graphic, and wording. If you check the stats page for your own link, the number there might be higher, because it might include some of the clicks I left out.
 
 **How much traffic does the site get?**
 

@@ -53,6 +53,8 @@ Carr’s argument goes something like this:
 Carr outlines two contrasting philosophies about technology's influence: instrumentalists and determinists. Instrumentalists believe technology is neutral—the way we use it determines the outcome. In contrast, determinists believe that the design of a technology inevitably sets into motion certain events and outcomes. Carr aligns more as a technology determinist than an instrumentalist and gives examples of how technologies have shaped and altered how we think, including the invention of writing, the Gutenberg printing press, and the Internet. All of these technologies have had an influence on how humans think and process information. The design of technology plays a part in the design of our minds.
 
 
+{% include ads.html %}
+
 ## How the screen differs from the page {#how-the-screen-differs-from-the-page}
 
 At first glance, one might think that the screen, full of words, mimics the printed page in a book, which is also full of words. However, computer screens are different from books in many ways. The following sections list a few salient characteristics of screens that Carr outlines:

@@ -49,6 +49,8 @@ Was I sleeping better? A bit. I wanted to sleep more soundly, but I still someti
 I also hoped that I would have a lot more energy in the evenings, but so far, I didn't notice a surge of new energy.
 
 
+{% include ads.html %}
+
 ## Driving {#driving}
 
 I found that driving was more enjoyable without a mapping application. It felt good to have a sense of where I was going without constantly looking at an electronic map (which rotated with the changing direction of the car) out of the corner of my eye. There was a lot of information a map imparted, not just the next direction but the larger context of the roadscape.

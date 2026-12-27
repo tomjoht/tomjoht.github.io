@@ -10,6 +10,8 @@ order: 16
 rebrandly: https://idbwrtng.com/prompt-engineering-issue-tracking-systems
 ---
 
+{% include older_ai_note.html %}
+
 To make a somewhat strange analogy, I think that issue tracking systems are like the *intestines* of an IT organization&mdash;through these channels, nearly all information flows: bugs, iterations, priorities, user issues, release blockers, needed information, and more. For this reason, this series on prompt engineering would be incomplete if I didn't examine whether and how AI techniques could be used as technical writers work within these channels.
 
 {% if site.format == "web" %}

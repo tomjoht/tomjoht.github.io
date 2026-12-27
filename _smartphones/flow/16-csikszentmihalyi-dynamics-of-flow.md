@@ -118,6 +118,8 @@ Seeing this pattern in my content generation process, even for the technical doc
 
 Understanding the balance between reading and writing helped transform focus sessions from a slog to a journey. Part of the struggle with writing is trying to explain something we ourselves don’t fully understand. As we tax our brains to articulate an idea, process, or description that we can’t fully grasp ourselves, this puts our mental wheels into overdrive. Crystallizing the words in our minds into coherent, organized explanations is difficult. But balancing this activity with reading reduced the strain. It seemed effortless.
 
+{% include ads.html %}
+
 ### Goals {#goals}
 
 Another point Csikszentmihalyi mentions as a trait of flow is goals: “To be able to experience flow, one must have clear goals to strive for” (209). On the surface, goals might seem like just another box checked with documentation-writing. Working facilitates the achievement of goals criteria more easily than when we are at home and have free time. Not only do we have tickets in issue tracking systems that establish the work (providing a “goal"), but managers usually require us to formulate goals we’re working to achieve (for example, OKRs).

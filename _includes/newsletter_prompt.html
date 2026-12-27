@@ -1,0 +1,16 @@
+{% comment %}
+Newsletter prompt shown in the body of posts and course pages. It's included at
+the end of ads.html, which is already on nearly every page, so there's no need
+to add it to pages one at a time. The button opens the signup form in the
+#newsletterModal popup (in default.html). Without JavaScript, it goes to
+/newsletter/ instead. Clicks are sent to Google Analytics as
+newsletter_prompt_click. To hide it on a page, add newsletter_prompt: false to
+the front matter.
+{% endcomment %}
+{% unless page.newsletter_prompt == false or newsletter_prompt_shown %}
+{% assign newsletter_prompt_shown = true %}
+<div class="newsletterPrompt" data-markdown-ignore>
+    <p>{% if page.collection == "docs" %}If you're finding this course useful, subscribe to my newsletter. You'll get my latest posts about API documentation, AI, and technical writing by email.{% elsif page.collection == "ai" %}If you're finding this course useful, subscribe to my newsletter. You'll get my latest posts about AI, agent skills, and technical writing by email.{% else %}If you like this content, subscribe to my newsletter. You'll get my latest posts about AI, API documentation, and technical writing by email.{% endif %}</p>
+    <a class="btn btn-primary noCrossRef" href="/newsletter/" data-bs-toggle="modal" data-bs-target="#newsletterModal" onclick="if (window.gtag) { gtag('event', 'newsletter_prompt_click', { prompt_section: '{{ page.collection | default: "pages" }}' }); }"><i class="fa fa-envelope" aria-hidden="true"></i> Subscribe to newsletter</a>
+</div>
+{% endunless %}

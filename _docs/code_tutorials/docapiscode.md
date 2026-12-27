@@ -15,3 +15,5 @@ last-modified: 2023-05-28
 {% include chapter_description.html %}
 
 {% include minitoc.html %}
+
+{% include ads.html %}

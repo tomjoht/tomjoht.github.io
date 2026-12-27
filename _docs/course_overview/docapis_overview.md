@@ -49,3 +49,5 @@ The course runs roughly in the order below, moving from what REST APIs are, thro
 ## About this section
 
 {% include minitoc.html %}
+
+{% include ads.html %}

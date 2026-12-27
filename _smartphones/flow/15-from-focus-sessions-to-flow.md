@@ -67,6 +67,8 @@ How could I tweak these ninety-minute sessions to induce more flow? That seemed 
 <figure><img class="large" src="{{site.media}}/writer-in-flow-c.jpg" alt="Writer in state of flow" /><figcaption>Entering states of flow during 90-minute focus sessions would result in maximum productivity without incurring a huge mental toll.</figcaption></figure>
 
 
+{% include ads.html %}
+
 ## Conditions for flow {#conditions-for-flow}
 
 Csikszentmihalyi talks extensively about flow conditions. The most common examples of activities that generate flow include sports, music, dancing, sex, and religious experience. However, people can achieve flow through virtually any activity that they pay careful attention to, such as observing art, eating, or looking at landscapes.

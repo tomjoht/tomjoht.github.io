@@ -10,6 +10,8 @@ order: 13
 rebrandly: https://idbwrtng.com/prompt-engineering-iterative-cot
 ---
 
+{% include older_ai_note.html %}
+
 In this prompt engineering series, I've often focused on a specific technique one at a time, but in this tutorial, I'll show how multiple techniques can work together successfully, such as the following:
 
 * The interview and transcript as a way to gather information

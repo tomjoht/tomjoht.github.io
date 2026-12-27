@@ -141,6 +141,8 @@ The widespread recognition of Forster's quotation reinforces its validity. The m
 Regardless of how language works, there’s no greater tool for thinking than writing. Not only can you see your thoughts in concrete form but you can also refine the logic of your arguments, trace out more complex trajectories of ideas, build elaborate narratives, and more. 
 
 
+{% include ads.html %}
+
 ## The first time I became aware of consciousness {#the-first-time-i-became-aware-of-consciousness}
 
 Language leads to thought, but thought alone doesn't trigger consciousness. You need a complex external event to set your thinking wheels spinning in ways that make you aware of yourself.

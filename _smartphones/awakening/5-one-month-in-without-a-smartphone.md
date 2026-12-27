@@ -84,6 +84,8 @@ Wouldn’t it be nice, I thought, to have my own classical CDs where I could cho
 At a thrift shop, I also found a whole shelf of CDs and picked up a handful for a dollar each (one included Gershwin’s Rhapsody in Blue, which brought memories of watching Fantasia back to my kids). I realized that I could get classical music from the radio, from Spotify, or elsewhere, but I liked being offline. I liked having more control and awareness of what I’m listening to. I liked being unplugged. There was something deeply calming about it, not to be interrupted by someone speaking between each track.
 
 
+{% include ads.html %}
+
 ## Cameras {#cameras}
 
 The point-and-shoot camera I bought (a Canon Powershot Elph 180) was disappointing. I thought that even with a point-and-shoot, I wouldn’t need to do much besides press a button. Nope. I have to re-learn how to use a camera as well. Even after learning how to use it, though, the pictures are still poor. I searched online for a better point and shoot and realized that all good options cost more than I wanted to spend.

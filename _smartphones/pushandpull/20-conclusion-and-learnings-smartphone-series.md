@@ -114,6 +114,8 @@ I’ve learned that, for me, print books are superior to anything on a screen. T
 At work, I’ve been running a book club focused on the automotive and transportation industry. I’m also reading long documents at work (whether product requirements, engineering designs, or other documents that others usually just glance at). Yes, I print them out and have a stapler at my desk. Recently, a neighboring engineer heard the sound of a stapler and perked up, noting that he hadn't heard the sound of a stapler for years. I now make a point of stapling things proudly.
 
 
+{% include ads.html %}
+
 ## Writing {#writing}
 
 I learned that writing is a conversation with the texts I’m reading. Previously, I approached writing primarily by following a technique of asking 20 questions about the topic and trying to answer them—going through this round of questioning multiple times. While this brainstorming technique still worked, it wasn’t as powerful as finding a relevant author to read and then summarizing, commenting, and building off of the author’s ideas. Writing is a conversation you’re having with other authors.

@@ -68,3 +68,5 @@ mytags:
 {% for item in page.mytags %}
 * [{{item.title}}]({{item.url}})
 {% endfor %}
+
+{% include ads.html %}
