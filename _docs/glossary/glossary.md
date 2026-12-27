@@ -160,6 +160,8 @@ w:
 y:
   - yaml
 last-modified: 2020-09-07
+redirect_from:
+- /learnapidoc/api-glossary.html
 ---
 
 The API documentation landscape is full of jargon, acronyms, and many new terms. This glossary provides a list of terms and definitions.

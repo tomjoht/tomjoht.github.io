@@ -7,6 +7,8 @@ sidebar: docapis
 section: metrics
 path1: learnapidoc/docapis_metrics_and_measurement.html
 last-modified: 2022-02-07
+redirect_from:
+- /learnapidoc/docapis_metrics_quality_checklist.html
 ---
 
 {% include coffeeshopbook.html %}

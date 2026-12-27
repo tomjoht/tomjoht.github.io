@@ -8,6 +8,8 @@ keywords: chunking, agent readability, MCP servers, MCP ingestion, RAG, retrieva
 rebrandly: https://idbwrtng.com/chunking-content-parsers
 description: "This post continues my series on agent readability by looking at chunking. When docs are ingested into an MCP server or other retrieval system, a chunker splits each page into passages, and the agent often sees only those passages rather than the whole page. I walk through how ingestion works, how one chunker (Google's Agent Search) sizes chunks in tokens, and how headings, section length, long tables, long code samples, images, procedures, and tabs hold up when a page gets chunked."
 linkedin: https://lnkd.in/p/gYM9vfea
+redirect_from:
+- /blog/chunking-content-for-agent-readability/
 ---
 
 * TOC

@@ -8,6 +8,8 @@ sidebar: docapis
 section: likeadeveloper
 path1: learnapidoc/likeadeveloper.html
 last-modified: 2026-10-17
+redirect_from:
+- /ai/docapis_get_auth_keys.html
 ---
 
 {% include coffeeshopbook.html %}

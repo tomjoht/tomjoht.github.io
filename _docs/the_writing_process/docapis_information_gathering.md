@@ -7,6 +7,9 @@ sidebar: docapis
 section: writing_process
 path1: learnapidoc/writing_process.html
 last-modified: 2026-10-17
+redirect_from:
+- /learnapidoc/docapis_gathering_info.html
+- /learnapidoc/docapis_info_gathering.html
 ---
 
 {% include coffeeshopbook.html %}

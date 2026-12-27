@@ -6,6 +6,8 @@ categories:
 keywords:
 rebrandly: https://idratherbewriting.site/proselikeprose
 description: "Some recent experiences have prompted me to rethink the value of treating docs like code in some respects. I want to return to focusing more on content rather than technical workflows, especially when creating new content. Some of the docs-like-code processes exclude too many people in non-engineer roles who would otherwise contribute to the review and development of the content."
+redirect_from:
+- /blog/code-like-code-and-prose-like-prose/
 ---
 
 * TOC

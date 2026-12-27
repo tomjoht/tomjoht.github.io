@@ -8,6 +8,8 @@ sidebar: docapis
 section: introtoapis
 path1: learnapidoc/docapis_introtoapis.html
 last-modified: 2026-10-17
+redirect_from:
+- /learnapidoc/docapis_what-is-a-rest-api.html
 ---
 
 {% include coffeeshopbook.html %}

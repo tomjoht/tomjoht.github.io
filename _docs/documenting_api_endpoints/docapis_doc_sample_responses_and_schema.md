@@ -9,6 +9,7 @@ section: docendpoints
 path1: learnapidoc/docendpoints.html
 redirect_from:
 - /learnapidoc/docapis_doc_sample_responses.html
+- /ai/docapis_doc_sample_responses_and_schema.html
 last-modified: 2026-10-17
 ---
 

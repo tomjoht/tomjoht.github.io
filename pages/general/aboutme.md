@@ -1,6 +1,9 @@
 ---
 title: Tom Johnson
 permalink: /aboutme/
+redirect_from:
+- /about-me/
+- /about-2/
 ---
 
 <figure style="width: 270px; float: right; margin-left: 15px;"><img src="{{site.media}}/tombeachaboutme.jpg" alt="Hi, I&#039;m Tom Johnson, a technical writer in the Seattle, Washington area."/><figcaption>Hi, I&#039;m Tom Johnson, a technical writer based in Seattle</figcaption></figure>

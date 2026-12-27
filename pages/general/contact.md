@@ -7,6 +7,9 @@ status: publish
 type: page
 published: true
 focus: noform
+redirect_from:
+- /contact-us/
+- /learnapidoc/contact.html
 ---
 
 For most questions, instead of reaching out to me, try these two channels first:

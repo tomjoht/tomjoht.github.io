@@ -6,6 +6,8 @@ description: "Looking at trends in job advertisements tells us that subject-matt
 podcast_link: https://dts.podtrac.com/redirect.mp3/s3.us-west-1.wasabisys.com/idbwmedia.com/podcasts/pugetsoundtrends.mp3
 categories:
 - podcasts
+redirect_from:
+- /simplifying-complexity/both-a-generalist-and-specialist-through-technical-acuity.html
 ---
 
 ## Related video and audio

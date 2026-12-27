@@ -8,6 +8,9 @@ sidebar: docapis
 section: docconceptual
 path1: learnapidoc/docconceptual.html
 last-modified: 2026-10-17
+redirect_from:
+- /learnapidoc/docapis_best_practices_with_api_documentation.html
+- /learnapidoc/pubapis_best_practices_for_api_docs.html
 ---
 
 {% include coffeeshopbook.html %}

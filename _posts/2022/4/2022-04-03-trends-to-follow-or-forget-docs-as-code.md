@@ -8,6 +8,8 @@ rebrandly: https://idbwrtng.com/trendsdocs-as-code
 series: "Trends to follow or forget"
 sidebar: sidebar_fizzled_trends
 description: "This post is <a href='/trends/trends-to-follow-or-forget-intro.html'>part of a series</a> that explores tech comm trends that I've either followed or forgotten, and why. The overall goal is to better understand the reasons that drive trend adoption or abandonment in my personal career. This post focuses on <i>Docs as Code</i>."
+redirect_from:
+- /trends/trends-to-follow-or-forget-api-docs-as-code.html
 ---
 
 * TOC

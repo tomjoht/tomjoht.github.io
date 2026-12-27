@@ -10,6 +10,9 @@ sidebar: docapis
 section: likeadeveloper
 path1: learnapidoc/likeadeveloper.html
 last-modified: 2026-10-17
+redirect_from:
+- /learnapidoc/postman_request.html
+- /ai/docapis_postman.html
 ---
 
 {% include coffeeshopbook.html %}

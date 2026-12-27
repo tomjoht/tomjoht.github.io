@@ -3,6 +3,9 @@ title: Advertising
 permalink: /advertising/
 type: page
 last-modified: 2026-12-27
+redirect_from:
+- /advertise/
+- /ads.html
 ---
 
 <img style="float:right; padding-left:15px; max-width: 300px;" src="{{site.media}}/youradhere.svg" alt="advertising on I'd Rather Be Writing"/>

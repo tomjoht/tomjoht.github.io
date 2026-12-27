@@ -7,6 +7,8 @@ sidebar: docapis
 section: resources
 path1: learnapidoc/resources.html
 last-modified: 2026-10-18
+redirect_from:
+- /learnapidoc/docapis_more_rest_exercises.html
 ---
 
 {% include coffeeshopbook.html %}

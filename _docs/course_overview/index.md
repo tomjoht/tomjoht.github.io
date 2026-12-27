@@ -8,6 +8,8 @@ section: introtoapis
 path1: learnapidoc/docapis_overview.html
 weight: 0.1
 last-modified: 2026-10-17
+redirect_from:
+- /learnapidoc/docapis_course_overview.html
 ---
 
 In this course on writing documentation for APIs, instead of just talking about abstract concepts, I contextualize APIs with a direct, hands-on approach. You'll first learn about API documentation by using a simple weather API to put a weather forecast on your site.

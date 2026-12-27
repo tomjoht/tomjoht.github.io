@@ -7,6 +7,8 @@ sidebar: docapis
 section: introtoapis
 path1: learnapidoc/docapis_introtoapis.html
 last-modified: 2026-10-17
+redirect_from:
+- /learnapidoc/identify_goals.html
 ---
 
 {% include coffeeshopbook.html %}

@@ -8,6 +8,8 @@ sidebar: docapis
 section: docconceptual
 path1: learnapidoc/docconceptual.html
 last-modified: 2020-09-20
+redirect_from:
+- /learnapidoc/docapis_api_conceptual_overview.html
 ---
 
 {% include coffeeshopbook.html %}

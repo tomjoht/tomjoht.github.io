@@ -30,7 +30,7 @@ The skill is a sidecar skill, meaning it runs on an automation schedule — ever
 
 ## An AI chat analyzer skill
 
-The other skill I've been building is an AI chat analyzer skill. It takes logs as its input and generates actionable recommendations for documentation improvements. The focus on the documentation itself is intentional. Rather than trying to build product skills that solve the docs' problems on their own, I'd rather fix the docs directly. This is the ["docs-first" approach]((/ai/product-skills-docs-first.html)) I argue for in my series on [product skills](/ai/product-skills.html).
+The other skill I've been building is an AI chat analyzer skill. It takes logs as its input and generates actionable recommendations for documentation improvements. The focus on the documentation itself is intentional. Rather than trying to build product skills that solve the docs' problems on their own, I'd rather fix the docs directly. This is the ["docs-first" approach](/ai/product-skills-docs-first.html) I argue for in my series on [product skills](/ai/product-skills.html).
 
 This AI chat analyzer skill is more ambitious and data intensive, as the log files I input can be large (database-size) datasets. This skill has 8 stages. First it parses the logs, then it makes sense of the logs (defines goals the user had, vocabulary used, related products, outcome success, etc.). The next stage looks for patterns of failure and root causes. Later stages kick off various subagents to look for the needed improvements in the documentation, and then create bugs that provide recommendations on the documentation improvements, explaining the reasons why. 
 

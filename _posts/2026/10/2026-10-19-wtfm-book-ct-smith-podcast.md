@@ -15,6 +15,8 @@ podcast_file_size: 37.3
 podcast_duration: "00:51:36"
 podcast_length: 37273326
 linkedin: https://lnkd.in/p/gk2V4D3s
+redirect_from:
+- /blog/wtfm-book-podcast/
 ---
 
 Note: These shownotes are AI-generated.

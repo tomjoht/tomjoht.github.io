@@ -104,6 +104,8 @@ topnav_dropdowns:
           url: /newsletter/
         - title: Site analytics
           url: /analytics/
+        - title: Agent traffic report
+          url: /agent-traffic/
         - title: Advertising
           url: /advertising/
         - title: Archives

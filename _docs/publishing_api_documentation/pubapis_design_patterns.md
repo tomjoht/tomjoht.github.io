@@ -7,6 +7,8 @@ weight: 9.2
 section: publishingapis
 path1: learnapidoc/publishingapis.html
 last-modified: 2026-10-17
+redirect_from:
+- /learnapidoc/docapis_design_patterns.html
 ---
 
 {% include coffeeshopbook.html %}

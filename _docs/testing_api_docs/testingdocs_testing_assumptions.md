@@ -7,6 +7,9 @@ sidebar: docapis
 section: testingdocs
 path1: learnapidoc/testingdocs.html
 last-modified: 2026-10-17
+redirect_from:
+- /learnapidoc/testingdocs_test_assumptions.html
+- /learnapidoc/testingdocs_test_your_assumptions.html
 ---
 
 {% include coffeeshopbook.html %}

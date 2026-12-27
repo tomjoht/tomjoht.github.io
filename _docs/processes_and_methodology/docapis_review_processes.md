@@ -7,6 +7,8 @@ sidebar: docapis
 section: devportals
 path1: learnapidoc/docapis_managing_doc_processes.html
 last-modified: 2026-10-18
+redirect_from:
+- /learnapidoc/docapis_doc_review_process.html
 ---
 
 {% include coffeeshopbook.html %}

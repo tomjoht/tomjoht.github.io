@@ -8,6 +8,8 @@ sidebar: docapis
 section: docapiscode
 path1: learnapidoc/doccode.html
 last-modified: 2026-10-17
+redirect_from:
+- /learnapidoc/docapis_code_samples.html
 ---
 
 {% include coffeeshopbook.html %}

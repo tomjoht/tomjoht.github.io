@@ -8,6 +8,7 @@ section: introtoapis
 path1: learnapidoc/docapis_overview.html
 redirect_from:
 - /learnapidoc/docapis_course_slides.html
+- /learnapidoc/workshop-activities.html
 last-modified: 2026-10-17
 ---
 

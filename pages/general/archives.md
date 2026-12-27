@@ -49,6 +49,9 @@ myarchives:
   url: /archives-2006/
 - title: Posts by tag
   url: /tags/
+redirect_from:
+- /archive/
+- /blog/archive/
 ---
 
 The following are an archive of my posts by year, as well as posts by tag. I've been blogging since 2006. See also [All posts by year](/all) for a list of post titles by year.

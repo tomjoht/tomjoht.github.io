@@ -9,6 +9,7 @@ path1: learnapidoc/docendpoints.html
 redirect_from:
 - /learnapidoc/docapis_doc_methods.html
 - /learnapidoc/docapis_doc_resource_urls_and_methods.html
+- /learnapidoc/docapis_doc_endpoints.html
 last-modified: 2026-10-17
 ---
 

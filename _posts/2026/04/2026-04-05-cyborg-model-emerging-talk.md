@@ -17,6 +17,8 @@ podcast_duration: "01:28:36"
 podcast_length: 70947155 
 image: youtubethumbemergingpicturethumb.png
 linkedin: https://www.linkedin.com/posts/tomjoht_the-emerging-picture-of-a-changed-profession-activity-7431710312594124801-s0D9
+redirect_from:
+- /cyborg-model-emerging-talk/
 ---
 
 * TOC
