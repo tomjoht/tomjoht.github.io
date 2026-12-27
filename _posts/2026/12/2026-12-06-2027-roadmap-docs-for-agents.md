@@ -1,13 +1,13 @@
 ---
 title: "A 2027 roadmap for technical writers: designing docs and products for agents"
 permalink: /blog/2027-roadmap-docs-for-agents
-date: 2026-12-27
+date: 2026-12-20
 categories:
 - ai
 keywords: 2027 roadmap, technical writing, designing docs for agents, agent readability, agent skills, agent analytics, task-outcome evals, share of model, product friction loop, MCP chunking, llms.txt
 rebrandly: https://idbwrtng.com/2027-roadmap-docs-for-agents
 description: "A three-phase roadmap for technical writers heading into 2027, adapted from a recent presentation. Phase 1 uses agent skills to compress routine doc maintenance, Phase 2 focuses on designing and testing documentation for coding agents alongside human developers and non-technical builders, and Phase 3 feeds recurring agent friction back into product design to earn share of model."
-image: 2027-roadmap-docs-for-agents-napkin-thumb.jpg
+image: 2027-roadmap-docs-for-agents-napkin-v2-thumb.jpg
 ---
 
 * TOC
@@ -23,19 +23,19 @@ From my own experience this year, simply doing the traditional tech writer job f
 2. **Design documentation for coding agents** so they succeed when building with a product (this is where I want to spend most of 2027).
 3. **Feed agent friction back into product design** so agents choose a product on merit.
 
-<figure><img style="max-width: 650px" src="{{site.media}}/2027-roadmap-docs-for-agents-napkin.jpg" alt="Black-and-white napkin sketch showing the three-phase 2027 roadmap for technical writers: automating routine doc work from 5 days to 1, designing and testing docs for agents, and feeding friction back into product merit" /><figcaption>A three-phase roadmap for 2027: automate routine doc maintenance, spend the reclaimed time designing docs for agents, and route recurring agent friction back into product fixes.</figcaption></figure>
+<figure><img style="max-width: 650px" src="{{site.media}}/2027-roadmap-docs-for-agents-napkin-v2.jpg" alt="Black-and-white napkin sketch showing the three-phase 2027 roadmap for technical writers: automating routine doc work from 5 days to 2, designing and testing docs for agents, and feeding friction back into product merit" /><figcaption>A three-phase roadmap for 2027: automate routine doc maintenance, spend the reclaimed time designing docs for agents, and route recurring agent friction back into product fixes.</figcaption></figure>
 
 ## Phase 1: Automate routine doc work
 
 Most of my 2026 went into Phase 1. I found that [reusable agent skills](/ai/skills.html) can compress a full week of recurring doc maintenance down to two or three days, which frees up the rest of the week for Phase 2. For example, I use skills to generate release notes and breaking-change checks straight from code diffs. I turn rough SME notes and API specs into publishable drafts, and I run scheduled checks on incoming API source code changes to stage review comments before release.
 
-<figure><img style="max-width: 650px" src="{{site.media}}/2027-roadmap-phase1-automate-v2.jpg" alt="Pop-art silkscreen illustration of a retro robot typing routine documents at a desk while a human writer leans back in a chair with a mug of coffee thinking about bigger ideas" /><figcaption>Phase 1: Compressing routine documentation maintenance to two or three days a week with reusable agent skills.</figcaption></figure>
+<figure><img style="max-width: 650px" src="{{site.media}}/2027-roadmap-phase1-napkin.jpg" alt="Black-and-white napkin sketch showing routine doc maintenance compressed from 5 days to 2 days (Monday and Tuesday) so Wednesday through Friday can be spent on agent docs and strategy" /><figcaption>Phase 1: Compressing routine documentation maintenance to two or three days a week so the reclaimed bandwidth goes toward agent docs and strategy.</figcaption></figure>
 
 In other words, routine drafting is getting pretty close to a commodity, and compressing that work buys me time for harder problems that automated drafting won't solve. That said, there's a real risk in compressing too aggressively: if you automate yourself completely out of day-to-day product documentation, you can start losing your subject-matter expertise (a tension I explore in more detail in [Tech comm predictions for 2027](/blog/tech-comm-predictions-for-2027)). Technical writers still need to stay close enough to the product to own governance, consistency, and accuracy, because docs without an owner tend to decay into an outdated wiki fairly quickly.
 
 ## Phase 2: Design docs for an "alien" audience
 
-<figure><img style="max-width: 650px" src="{{site.media}}/2027-roadmap-phase2-agent-docs.jpg" alt="Pop-art silkscreen illustration of a retro robot wearing glasses inspecting modular document cards and building blocks with a magnifying glass" /><figcaption>Phase 2: Designing modular, structured documentation for coding agents that read in isolated chunks.</figcaption></figure>
+<figure><img style="max-width: 650px" src="{{site.media}}/2027-roadmap-phase2-napkin.jpg" alt="Black-and-white napkin sketch showing modular doc chunks flowing into a measurement and testing stack (analytics, scorecards, evals) to serve three audiences: agents, developers, and builders" /><figcaption>Phase 2: Designing modular, structured documentation and testing it with analytics, scorecards, and evals across three audiences.</figcaption></figure>
 
 Phase 2 is where I plan to spend most of 2027, and where I think technical writers more broadly should focus. Public traffic reports across several documentation platforms all point in the same direction:
 
@@ -88,7 +88,7 @@ When their agent stalls on project setup, authentication, or account configurati
 
 ## Phase 3: Design products so agents choose them
 
-<figure><img style="max-width: 650px" src="{{site.media}}/2027-roadmap-phase3-product-merit.jpg" alt="Pop-art silkscreen illustration of a mechanical robot hand picking a standout geometric tin off a shelf of colorful tins" /><figcaption>Phase 3: Feeding recurring agent friction back into product improvements so agents pick the product on merit.</figcaption></figure>
+<figure><img style="max-width: 650px" src="{{site.media}}/2027-roadmap-phase3-napkin.jpg" alt="Black-and-white napkin sketch showing agent friction feeding into a product-gap fixing loop so the product gets chosen on merit among options A, B, and C" /><figcaption>Phase 3: Feeding recurring agent friction back into product improvements so agents pick the product on merit.</figcaption></figure>
 
 Once an agent can read the docs and build with an API, a harder question comes up. Why did the agent pick one product in the first place? Or why did it skip a product and reach for a competitor?
 
