@@ -108,3 +108,7 @@ In summary, in 2017 and beyond, we'll see developer documentation start to move 
 Remember that I'm just referring to trends with *developer docs*, such as API documentation. I'm not referring to documentation for non-technical end users, or documentation for airline mechanics or other groups who might not use Github and engineering workflows.
 
 What do you think? Am I on target with my 2017 predictions? Do you foresee problems with this direction?
+
+---
+
+*Related predictions posts: See all of my annual tech comm predictions in the [Tech comm predictions archive](/predictions/).*

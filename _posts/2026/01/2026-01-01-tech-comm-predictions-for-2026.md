@@ -223,3 +223,7 @@ Vanguard. [Vanguard Economic and Market Outlook 2026](https://corporate.vanguard
 Wingårdh, Vanessa. [AI Was Supposed to Cure Cancer - We Got This Instead](https://www.youtube.com/watch?v=NQEOMgdzBI4). YouTube, 12 Oct. 2025.
 
 Wolfenstein, Konrad. [AI Market Share - ChatGPT's Dominance Is Crumbling](https://xpert.digital/en/ai-market-share/). Xpert.Digital, 28 Dec. 2025.
+
+---
+
+*Related predictions posts: See all of my annual tech comm predictions in the [Tech comm predictions archive](/predictions/).*

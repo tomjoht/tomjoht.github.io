@@ -221,6 +221,10 @@ I also automated some publishing tasks through more sophisticated scripts (see m
 
 I've covered a lot of ground in this post. It's long because I'm thinking through issues and sorting them out in my mind. What can we do to prepare and harness AI in 2025? I'm going to keep the same trajectory as 2024: continuing with my regular prompt engineering for docs study group sessions at work and [blog series](/ai/prompt-engineering.html), which will drive more posts in this category on my blog. I'll keep experimenting and adding to the workflows where I can incorporate AI. I'll continue tracking and monitoring my CLs and see if my trajectory corresponds with similar trajectories of those in my prompt engineering study group.
 
+---
+
+*Related predictions posts: See all of my annual tech comm predictions in the [Tech comm predictions archive](/predictions/).*
+
 
 
 

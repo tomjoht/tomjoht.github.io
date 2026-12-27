@@ -230,6 +230,10 @@ Um there was this little tagline that we were putting on our on our changelists 
 
 **Fabrizio:** Thank you.
 
+---
+
+*Related predictions posts: See all of my annual tech comm predictions in the [Tech comm predictions archive](/predictions/).*
+
 
 
 

@@ -174,6 +174,8 @@ As I said earlier, I'm less confident about how everything will play out in 2024
 <hr/>
 <p><small>Images in this post are from DALLE.</small></p>
 
+*Related predictions posts: See all of my annual tech comm predictions in the [Tech comm predictions archive](/predictions/).*
+
 <style>
     img.predictionsPost {
     max-width: 600px;
