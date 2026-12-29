@@ -9,6 +9,7 @@ keywords: tech comm predictions 2027, agent-focused documentation, agent tech wr
 rebrandly: https://idbwrtng.com/tech-comm-predictions-for-2027
 description: "My tech comm predictions for 2027 center on one core shift: technical writers will start treating AI agents as a coequal audience for documentation. From automating routine doc updates and fixing Markdown mirrors to chunk architecture, thin skills with MCP, functional documentation testing, agent analytics, and marketing convergence, this post looks at 10 consequences of becoming an agent tech writer."
 image: tech-comm-predictions-2027-menagerie-thumb.jpg
+linkedin: https://lnkd.in/p/gwYkX_Qf
 ---
 
 * TOC
