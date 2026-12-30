@@ -11,7 +11,7 @@ description: "One of the advantages of recent Gen AI updates is the massive toke
 podcast_link: https://dts.podtrac.com/redirect.mp3/s3.us-west-1.wasabisys.com/idbwmedia.com/podcasts/promptengvid5-longtokencontexts.mp3
 podcast_file_size: 21.5
 podcast_duration: "21:58"
-podcast_length: 21089427
+podcast_length: 20050057
 image: promptengvid5-longtokencontextsthumb.png
 rebrandly: https://idbwrtng.com/podcast-prompt-eng-long-token-contexts
 ---

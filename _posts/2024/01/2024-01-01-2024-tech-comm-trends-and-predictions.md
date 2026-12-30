@@ -15,7 +15,7 @@ description: "I've been mulling over whether to write a trends post this year. T
 podcast_link: https://dts.podtrac.com/redirect.mp3/s3.us-west-1.wasabisys.com/idbwmedia.com/podcasts/predictions2024podcastv2.mp3
 podcast_file_size: 27.3
 podcast_duration: "28:28"
-podcast_length: 27,333,319
+podcast_length: 22330349
 image: predictions2024image0thumb.jpg
 ---
 

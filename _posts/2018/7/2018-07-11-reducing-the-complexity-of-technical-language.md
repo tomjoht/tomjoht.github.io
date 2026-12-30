@@ -10,7 +10,7 @@ image: idratherbewritinglogo.png
 podcast_link: https://www.podtrac.com/pts/redirect.mp3/s3.us-west-1.wasabisys.com/idbwmedia.com/podcasts/glossaryreading.mp3
 podcast_file_size:  36.1 MB
 podcast_duration: "43:29"
-podcast_length: 36109111
+podcast_length: 35315247
 ---
 
 * TOC

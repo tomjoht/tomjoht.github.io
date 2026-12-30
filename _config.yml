@@ -230,7 +230,8 @@ podcast_album_art: https://s3.us-west-1.wasabisys.com/idbwmedia.com/images/idrat
 podcast_title: I'd Rather Be Writing Podcast
 podcast_owner: Tom Johnson
 podcast_email: tomjoht@gmail.com
-podcast_explicit: "No"
+podcast_explicit: "false" # Apple requires true or false
+podcast_guid: fed698dc-beef-5587-b5a5-7db20c8dbcc3 # permanent ID for the podcast. Don't change it, even if the feed address changes
 podcast_author: Tom Johnson
 podcast_description: Topics and issues for technical writers. Improve your technical communication role. Empower users with better documentation.
 podcast_summary: A technical writing podcast about the latest trends and practices in the field of technical communication. Technical communication includes topics like technical writing (software help), AI, information architecture, usability, API documentation, information design, web design, illustration, DITA, structured authoring, content strategy, visual communication, and more. If you're a technical writer or interested in technical writing, this is the one of few podcasts in this niche. I also have a blog at https://idratherbewriting.com where the podcasts and other blog topics are published. For an index of all podcasts, see https://idratherbewriting.com/podcasts.

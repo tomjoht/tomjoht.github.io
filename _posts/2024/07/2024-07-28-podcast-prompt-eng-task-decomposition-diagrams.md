@@ -11,7 +11,7 @@ description: "This tutorial will help you understand task decomposition by guidi
 podcast_link: https://dts.podtrac.com/redirect.mp3/s3.us-west-1.wasabisys.com/idbwmedia.com/podcasts/promptengvids6-task-decomposition.mp3
 podcast_file_size: 17.9
 podcast_duration: "18:38"
-podcast_length: 17887860
+podcast_length: 16822563
 image: promptengvids6-task-decompositionthumb.png
 ---
 

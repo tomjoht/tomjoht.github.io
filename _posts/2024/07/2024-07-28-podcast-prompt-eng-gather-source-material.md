@@ -12,7 +12,7 @@ description: "One of the most successful strategies for using AI is to pass in a
 podcast_link: https://dts.podtrac.com/redirect.mp3/s3.us-west-1.wasabisys.com/idbwmedia.com/podcasts/promptengvid2-gathersourcematerial.mp3
 podcast_file_size: 18.4
 podcast_duration: "18:02"
-podcast_length: 17316927
+podcast_length: 16833973
 image: promptengvid2-gathersourcematerialthumb.png
 ---
 

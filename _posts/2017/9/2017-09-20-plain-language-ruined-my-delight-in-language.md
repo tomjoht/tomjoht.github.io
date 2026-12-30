@@ -11,7 +11,7 @@ image: idratherbewritinglogo.png
 podcast_link: https://www.podtrac.com/pts/redirect.mp3/s3.us-west-1.wasabisys.com/idbwmedia.com/podcasts/plainlanguageanddelight.mp3
 podcast_file_size: 14.3 MB
 podcast_duration: "18:07"
-podcast_length: 4347754
+podcast_length: 14347754
 ---
 
 * TOC

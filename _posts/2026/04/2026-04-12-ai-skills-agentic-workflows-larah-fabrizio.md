@@ -11,7 +11,7 @@ description: "In this podcast, I chat with <a href='https://mcnuggies.dev'>Larah
 podcast_link: https://dts.podtrac.com/redirect.mp3/s3.us-west-1.wasabisys.com/idbwmedia.com/podcasts/larahfabrizioaiapril2026.mp3
 podcast_file_size: 62.9
 podcast_duration: "01:05:03"
-podcast_length: 62442309 
+podcast_length: 46922989
 image: podcastthumblarahfabapril2026thumb.png
 linkedin: https://www.linkedin.com/posts/tomjoht_podcast-how-valuable-are-agent-skills-conversation-share-7449456209021272064-209n
 ---

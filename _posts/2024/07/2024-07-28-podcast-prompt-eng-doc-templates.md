@@ -11,7 +11,7 @@ description: "In this tutorial, you'll learn how to use AI to populate documenta
 podcast_link: https://dts.podtrac.com/redirect.mp3/s3.us-west-1.wasabisys.com/idbwmedia.com/podcasts/promptengvid3-doctemplates.mp3
 podcast_file_size: 22.5
 podcast_duration: "22:47"
-podcast_length: 21,877,698
+podcast_length: 21321828
 image: promptengvid3-doctemplatesthumb.png
 rebrandly: https://idbwrtng.com/podcast-prompt-eng-doc-templates
 ---

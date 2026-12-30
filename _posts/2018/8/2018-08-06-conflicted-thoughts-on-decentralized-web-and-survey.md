@@ -11,7 +11,7 @@ image: idratherbewritinglogo.png
 podcast_link: https://www.podtrac.com/pts/redirect.mp3/s3.us-west-1.wasabisys.com/idbwmedia.com/podcasts/decentralizationandblogging.mp3
 podcast_file_size: 19.5 MB
 podcast_duration: "24:44"
-podcast_length: 19533658
+podcast_length: 19465311
 ---
 
 * TOC

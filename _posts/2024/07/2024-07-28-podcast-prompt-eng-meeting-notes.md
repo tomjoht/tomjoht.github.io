@@ -10,7 +10,7 @@ description: "For AI tools to generate accurate information for documentation yo
 podcast_link: https://dts.podtrac.com/redirect.mp3/s3.us-west-1.wasabisys.com/idbwmedia.com/podcasts/promptengvid1-meetingnotes.mp3
 podcast_file_size: 15.2
 podcast_duration: "15:29"
-podcast_length: 14867269
+podcast_length: 14437698
 image: promptengvid1-meetingnotesthumb.png
 rebrandly: https://idbwrtng.com/podcast-prompt-eng-meeting-notes
 ---

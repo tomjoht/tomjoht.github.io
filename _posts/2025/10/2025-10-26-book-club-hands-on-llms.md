@@ -13,7 +13,7 @@ description: "This is a recording of our AI book club discussion of <a href='htt
 podcast_link: https://dts.podtrac.com/redirect.mp3/s3.us-west-1.wasabisys.com/idbwmedia.com/podcasts/aibookclub-handsonllms.mp3
 podcast_file_size: 46.4
 podcast_duration: "59:33"
-podcast_length: 46,378,158
+podcast_length: 44233096
 image: handsonllmsthumb3.png
 linkedin: https://www.linkedin.com/posts/tomjoht_ai-book-club-a-human-in-the-loop-activity-7389293727149899776-G3Xo
 ---

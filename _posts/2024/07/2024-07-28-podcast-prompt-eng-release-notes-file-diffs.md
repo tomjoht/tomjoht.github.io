@@ -10,7 +10,7 @@ description: "You can use AI prompts when creating release notes for APIs by lev
 podcast_link: https://dts.podtrac.com/redirect.mp3/s3.us-west-1.wasabisys.com/idbwmedia.com/podcasts/promptengvid4-releasenotes.mp3
 podcast_file_size: 17
 podcast_duration: "17:31"
-podcast_length: 16815376 
+podcast_length: 16104592
 image: promptengvid4-releasenotesthumb.png
 rebrandly: https://idbwrtng.com/podcast-prompt-eng-release-notes-file-diffs
 ---

@@ -13,7 +13,7 @@ description: "This post provides a recording of our AI Book Club discussion of <
 podcast_link: https://dts.podtrac.com/redirect.mp3/s3.us-west-1.wasabisys.com/idbwmedia.com/podcasts/aibookclub-godhumananimalmachinev4.mp3
 podcast_file_size: 45141021
 podcast_duration: "55:39"
-podcast_length: 45.1
+podcast_length: 45141021
 image: godhumananimalmachine.png
 linkedin: https://www.linkedin.com/posts/tomjoht_ai-book-club-a-human-in-the-loop-activity-7421566262851297280-hCHC
 ---
