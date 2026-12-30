@@ -32,6 +32,9 @@ exclude:
   - _drafts
   - GEMINI.md
   - CLAUDE.md
+  - newsletter.py
+  - mailjet.local.env
+  - mailjet.local.env.example
 format: web
 
 plugins:

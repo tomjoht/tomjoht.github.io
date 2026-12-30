@@ -2,7 +2,7 @@
 title: Advertising
 permalink: /advertising/
 type: page
-last-modified: 2026-12-27
+last-modified: 2026-12-29
 redirect_from:
 - /advertise/
 - /ads.html
@@ -14,7 +14,7 @@ I'd Rather Be Writing (idratherbewriting.com) is one of the most popular sites w
 
 From January 1 through December 26, 2026, idratherbewriting.com had 523,374 page views. However, about 98,000 of those came from Singapore and China, and most of them were probably bots. Without those two countries, the site had 425,614 page views, or about 1,180 a day. That's about the same as in 2025, but the total time people spent reading fell 18%.
 
-Traffic is also much lower than it was a few years ago. Visits from search engines have fallen about 90% since 2022, and fewer regular readers are coming back too. AI tools that answer questions directly are probably a major reason for the drop in search. On the other hand, visits from LinkedIn more than doubled in 2026, from 6,318 to 14,221, and the newsletter has about 7,200 subscribers. For details about site metrics, audience, and popular content, see <a href="/analytics">Site analytics</a>.
+Traffic is also much lower than it was a few years ago. Visits from search engines have fallen about 90% since 2022, and fewer regular readers are coming back too. AI tools that answer questions directly are probably a major reason for the drop in search. On the other hand, visits from LinkedIn more than doubled in 2026, from 6,318 to 14,221, and the newsletter has about 6,800 subscribers. For details about site metrics, audience, and popular content, see <a href="/analytics">Site analytics</a> and <a href="/newsletter-stats/">Newsletter stats</a>.
 
 The following sections describe the advertising spaces and options.
 
@@ -155,15 +155,17 @@ The cost for inline text snippets to appear on the API doc site is $1,800 per ye
 
 ## Newsletter summaries {#newsletter_summaries}
 
-I sent out two newsletters per month to 7,200+ email subscribers. I also post the newsletter content on my blog and share the link on LinkedIn. The newsletter has an average open rate of about 35%, meaning of the 7,200 people who receive the newsletter, about 2,500 open the email. Here's an example of a newsletter summary:
+I send one or two newsletters per month (17 in 2026) to about 6,800 email subscribers. I also post the newsletter content on my blog and share the link on LinkedIn. My email service reports an average open rate of about 37%, but some of those opens come from software and not from people. At least 21% of subscribers (about 1,450 people) open each newsletter, and it could be as many as 35% (about 2,400 people). For more details, see [Newsletter stats](/newsletter-stats/). Here's an example of a newsletter summary:
 
 <figure><img style="max-width: 600px" src="{{site.media}}/sponsorsummarynewsletter.png" alt="Newsletter summary" /><figcaption>Newsletter summary -- a good summary has a call to action at the end</figcaption></figure>
 
 These newsletters contain summaries of my latest posts, plus the latest happenings in tech comm, such as articles, tools, issues, or other matters.  You can see a list of recent newsletters on my [newsletter page](/newsletter/). Sponsored summaries have the word "(Sponsor)" in parentheses in the title.
 
-Each newsletter typically has 4 article summaries + 1 sponsor summary. The sponsor summary is a two-paragraph chunk of text that you provide, describing your product, service, event, etc. Whatever you want the tech writer world to know about, you can share it in this summary. I might lightly edit the summary for style to fit the newsletter.
+Each newsletter typically has 3 or 4 article summaries + 1 sponsor summary. The sponsor summary is a two-paragraph chunk of text that you provide, describing your product, service, event, etc. Whatever you want the tech writer world to know about, you can share it in this summary. I might lightly edit the summary for style to fit the newsletter.
 
-Each newsletter summary gets an average of 75 clicks. The cost for a newsletter summary is $150 per newsletter.
+In 2026, the four sponsor summaries in the newsletter got clicks from 16 to 45 people each, or 28 on average. This count leaves out the security software that many companies use to check links in incoming email. That software clicks every link, so the number in your own tracking will probably be much higher.
+
+The cost for a newsletter summary is $150 per newsletter.
 
 ## Newsletter banners {#newsletter_banners}
 
@@ -171,7 +173,7 @@ The newsletters also feature banner ads that use the same 728 x 90px leaderboard
 
 <figure><img style="max-width: 600px" src="{{site.media}}/newsletterbanneradsexample.png" alt="Newsletter banner ads" /><figcaption>Newsletter banner ads -- the image receives a visual focus because the newsletter summaries are all text</figcaption></figure>
 
-Newsletter banner ads typically receive about 10 clicks per newsletter. As part of the newsletter, they also receive about 2,500 page views per newsletter.
+The six banner ads that ran in the newsletter from October through December 2026 got clicks from 3 to 15 people each, or 6 on average, not counting security software. A [newsletter summary](#newsletter_summaries) usually gets several times more clicks than a banner.
 
 I usually include about 4 banner ads per newsletter, with each banner ad separating the text summary.
 

@@ -764,7 +764,7 @@ I skipped this annual review for two years. Watching the numbers drop after 2023
 <ul>
   <li><b>Traffic from everywhere except search.</b> This tracks the audience that chose to visit the site directly or through links. Reading time works better than sessions here, since bots inflate the session count.</li>
   <li><b>Destination pages.</b> Visits to the blog home page, the course landing pages, and my author page show whether core readership is holding steady.</li>
-  <li><b>Newsletter subscribers.</b> This number isn't tracked in Google Analytics, but it's a direct measure of people who signed up to read my posts without a search engine or social platform in the middle. There are currently 7,200 subscribers.</li>
+  <li><b>Newsletter subscribers.</b> This number isn't tracked in Google Analytics, but it's a direct measure of people who signed up to read my posts without a search engine or social platform in the middle. There are currently about 6,800 subscribers. For details, see <a href="/newsletter-stats/">Newsletter stats</a>.</li>
   <li><b>Total reading time and returning visitors.</b> These show whether people are spending time on the site and coming back, and bots have less effect on them than on the other numbers.</li>
 </ul>
 
@@ -847,7 +847,7 @@ I skipped this annual review for two years. Watching the numbers drop after 2023
 </table>
 </div>
 
-<p>People still spent about 3,800 hours reading the site in 2026, or more than 10 hours a day. Ten of the top 30 pages were posts written that year, and the newsletter has 7,200 subscribers. For a blog about technical writing, that's still a good audience.</p>
+<p>People still spent about 3,800 hours reading the site in 2026, or more than 10 hours a day. Ten of the top 30 pages were posts written that year, and the newsletter has about 6,800 subscribers. For a blog about technical writing, that's still a good audience.</p>
 
 <p>However, the non-search audience has also dropped by almost two thirds since 2022, so the loss isn't limited to people looking for quick answers. Search was probably how many regular readers first found the site. With fewer people arriving that way, fewer of them become regular readers later. (Returning visitors are also undercounted, since browsers delete cookies and people switch devices.)</p>
 

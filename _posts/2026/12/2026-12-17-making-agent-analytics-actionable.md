@@ -6,7 +6,7 @@ categories:
 - ai
 keywords: agent analytics, AI agent traffic, agent traffic report, MCP retrieval, Markdown mirrors, llms.txt, agent-guessed 404s, redirects, agent skills, docs metrics
 rebrandly: https://idbwrtng.com/making-agent-analytics-actionable
-description: "In my previous post, <a href='/blog/breaking-down-ai-agent-traffic'>Breaking down AI agent traffic</a>, I wrote about the importance of putting together your own agent traffic report. In this post, I'll expand on this idea with more guidance. My agent analytics effort in progress and I'm documenting my journey here, so be patient and feel free to provide input to help steer it."
+description: "In my previous post, <a href='/blog/breaking-down-ai-agent-traffic'>Breaking down AI agent traffic</a>, I wrote about the importance of putting together your own agent traffic report. In this post, I'll expand on this idea with more guidance. My agent analytics effort is in progress and I'm documenting my journey here, so be patient and feel free to provide input to help steer it."
 image: making-agent-analytics-actionable-charcoal-thumb.jpg
 linkedin: https://lnkd.in/p/gexz8R62
 ---

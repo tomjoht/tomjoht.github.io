@@ -354,7 +354,7 @@
                   <table role="presentation" border="0" cellpadding="0" cellspacing="0">
                     <tr>
                       <td>
-                        <a href="https://idratherbewriting.com"><img src="{{site.media}}/idratherbewriting-site-logo.png" /></a>
+                        <a href="https://idratherbewriting.com"><img src="{{site.media}}/idratherbewriting-site-logo.png" alt="I'd Rather Be Writing" /></a>
 
 {{content}}
 
@@ -364,7 +364,7 @@
 {% assign postCount = page.number_of_posts %}
 
 {% for post in site.posts limit:postCount %}
-    <h2>{{ post.title }}</h2>
+    <h2><a href="{{ post.rebrandly }}" style="color:#000000;text-decoration:none;">{{ post.title }}</a></h2>
 
             {% if post.description %}
     <p>{{ post.description | strip_html }} <a href="{{ post.rebrandly }}">Read more &raquo;</a></p>
@@ -372,8 +372,12 @@
     <p>{{ post.content | strip_html | truncate: 500 }} <a href="{{ post.rebrandly }}">Read more &raquo;</a></p>
             {% endif %}
 
- {% if forloop.index == 3 %}
-
+{% comment %} The sponsor goes after the first post, where readers are more likely to see it. {% endcomment %}
+{% if forloop.first and page.layout == "newsletter" %}
+<div class="ad_slot">
+<h2><a href="https://idbwrtng.com/mintlifynewsletteraug2026" style="color:#000000;text-decoration:none;">How agent-ready are your docs? (Sponsor)</a></h2>
+<p>Mintlify scores your docs the way an AI agent sees them, based on whether the agent can find the page, parse the content, and use what it reads. <a href="https://idbwrtng.com/mintlifynewsletteraug2026">Get your Agent Score &raquo;</a></p>
+</div>
 {% endif %}
 
     {% if forloop.index < forloop.length %}
@@ -393,8 +397,6 @@
 <p>Code <b>TOMAPIS</b> takes $250 off. <a href="https://idbwrtng.com/docsgeekcourse">See the full syllabus and schedule</a>. Enrollments through that code earn me a commission.</p>
 </div>{% endif %}
 {% endcomment %}
-{% if page.layout == "newsletter" %}<div class="ad_slot"><a href="https://idbwrtng.com/mintlifynewsletteraug2026"><img width="516" style="width:100%;max-width:516px;height:auto;display:block;border:0;margin:0 0 6px 0;" src="{{site.media}}/mintlifynewsletter540x70dark.png" alt="Mintlify: How agent-ready are your docs? Get your Agent Score" /></a><p>How agent-ready are your docs? <a href="https://idbwrtng.com/mintlifynewsletteraug2026">Get your Agent Score</a></p></div>{% endif %}
-
 
                               </td>
                             </tr>
