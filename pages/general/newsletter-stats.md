@@ -5,11 +5,12 @@ type: page
 last-modified: 2026-12-29
 ---
 
-This report is AI-generated. I connected Claude to my Mailjet account and asked it to work out who reads my newsletter, what they click, and whether the list is growing.
+This report looks at who reads my newsletter, what they click, and whether the list is growing. Most of the numbers cover the 19 newsletters sent from November 26, 2025, through December 14, 2026, which is as far back as Mailjet keeps detailed records. The [four-year history](#history) goes back to 2023 with fewer details. For how the numbers were calculated, see [Where the numbers come from](#method).
 
-Most of the numbers cover the 19 newsletters sent from November 26, 2025, through December 14, 2026, which is as far back as Mailjet keeps detailed records. The [four-year history](#history) goes back to 2023 with fewer details. For how the numbers were calculated, see [Where the numbers come from](#method).
+This report is AI-generated. Claude put it together from the data in my Mailjet account.
+{: .aiNote}
 
-{{site.data.alerts.note}}There are three reports about this site's audience. This page covers the email newsletter. The <a href="/analytics/">Site analytics</a> page covers people who visit the site, and the <a href="/agent-traffic/">Agent traffic report</a> covers AI agents, crawlers, and other bots.{{site.data.alerts.end}}
+{{site.data.alerts.note}}There are five reports about this site's audience. This page covers the email newsletter. The <a href="/analytics/">Site analytics</a> page covers people who visit the site, the <a href="/podcast-stats/">Podcast stats</a> page covers the podcast, the <a href="/course-stats/">Course stats</a> page covers the courses, and the <a href="/agent-traffic/">Agent traffic report</a> covers AI agents, crawlers, and other bots.{{site.data.alerts.end}}
 
 * TOC
 {:toc}

@@ -761,6 +761,13 @@ a:focus {
   font-style: italic;
 }
 
+/* The line on the stats pages that says the report is AI-generated */
+.aiNote {
+  color: #707070;
+  font-size: 0.85em;
+  font-style: italic;
+}
+
 .podcastButtonsEmbedPost {
   padding-bottom: 20px;
 }

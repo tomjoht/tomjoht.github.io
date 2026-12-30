@@ -2,16 +2,17 @@
 title: Site analytics
 permalink: /analytics/
 type: page
-last-modified: 2026-12-27
+last-modified: 2026-12-29
 ---
 
 This page provides site analytics for my site. Each year in January, I gather up these analytics to analyze trends and plan content directions.
 
-{{site.data.alerts.note}}There are two traffic reports for this site. This page uses Google Analytics and covers mostly human readers. The <a href="/agent-traffic/">Agent traffic report</a> uses Cloudflare and covers AI agents, crawlers, and other bots.{{site.data.alerts.end}}
+{{site.data.alerts.note}}There are two traffic reports for this site. This page uses Google Analytics and covers mostly human readers. The <a href="/agent-traffic/">Agent traffic report</a> uses Cloudflare and covers AI agents, crawlers, and other bots. There are also separate reports for the <a href="/newsletter-stats/">newsletter</a>, the <a href="/podcast-stats/">podcast</a>, and the <a href="/course-stats/">courses</a>.{{site.data.alerts.end}}
 
 I skipped this annual review for two years. Watching the numbers drop after 2023 was discouraging, so I put off digging into them. After looking through the 2024, 2025, and 2026 data, the picture is clearer, but it's also much bleaker than I first thought. Search traffic is down about 90% since 2022, and fewer regular readers are coming back too. The 2026 totals look like a recovery, but most of that increase is probably from bots. If you only read part of this page, jump to [What changed in 2026](#what_changed_2026), [What I make of the decline](#what_it_means), and [The impact of AI on website traffic](#ai_impact) at the bottom, which explain what happened and which metrics still matter.
 
-{{site.data.alerts.note}}Most of the analysis on this page is AI-generated. Claude pulled the recent numbers from my Google Analytics account and wrote most of the text, and Gemini edited some of it. I asked the questions and added a few points of my own.{{site.data.alerts.end}}
+Most of the analysis on this page is AI-generated. Claude pulled the recent numbers from my Google Analytics account and wrote most of the text, and Gemini edited some of it. I asked the questions and added a few points of my own.
+{: .aiNote}
 
 {{site.data.alerts.note}}For details about advertising spaces available, see <a href="/advertising">Advertising</a>.{{site.data.alerts.end}}
 

@@ -108,6 +108,10 @@ topnav_dropdowns:
           url: /agent-traffic/
         - title: Newsletter stats
           url: /newsletter-stats/
+        - title: Podcast stats
+          url: /podcast-stats/
+        - title: Course stats
+          url: /course-stats/
         - title: Advertising
           url: /advertising/
         - title: Archives

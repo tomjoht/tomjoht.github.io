@@ -2,14 +2,15 @@
 title: Agent traffic report
 permalink: /agent-traffic/
 type: page
-last-modified: 2026-12-27
+last-modified: 2026-12-29
 ---
 
+This report looks at how AI agents, crawlers, and other bots use this site. The numbers are for 30 days, from November 27 through December 26, 2026, and most of them come from Cloudflare, which handles the requests to the site. For details about the tools and their limits, see [Where the numbers come from](#method).
+
 This report is AI-generated. I connected Claude to my analytics through Cloudflare and Google Analytics and asked it to explain the numbers in a lot of detail. Sorry if parts of it seem long or specific to the questions and concerns I had. I'm sharing it here as a way to learn about agent traffic.
+{: .aiNote}
 
-This page covers how AI agents, crawlers, and other bots use this site. The numbers are for 30 days, from November 27 through December 26, 2026, and most of them come from Cloudflare, which handles the requests to the site. For details about the tools and their limits, see [Where the numbers come from](#method).
-
-{{site.data.alerts.note}}There are two traffic reports for this site. This page covers all requests, and most of them come from bots. The <a href="/analytics/">Site analytics</a> page uses Google Analytics and covers mostly human readers. For how the two sets of numbers fit together, see <a href="#compare">How this compares with site analytics</a>.{{site.data.alerts.end}}
+{{site.data.alerts.note}}There are five reports about this site's audience. This page covers all requests to the site, and most of them come from bots. The <a href="/analytics/">Site analytics</a> page uses Google Analytics and covers mostly human readers. For how those two sets of numbers fit together, see <a href="#compare">How this compares with site analytics</a>. The other reports cover the <a href="/newsletter-stats/">newsletter</a>, the <a href="/podcast-stats/">podcast</a>, and the <a href="/course-stats/">courses</a>.{{site.data.alerts.end}}
 
 * TOC
 {:toc}
