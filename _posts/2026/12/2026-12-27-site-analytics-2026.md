@@ -13,7 +13,7 @@ image: ai-bots-as-messengers-thumb.jpg
 
 ## Starting with analytics
 
-Before we can get into the more interesting questions, we have to start with data. (If this part bores you, skip down to [Is the internet dying?](#is_the_internet_dying). The following sections break down analytics in all the major areas of my site. I include reports with metrics that I've never even provided before. In part this is because it's now much easier with AI &mdash; Claude can use APIs to reach into Google Analytics, YouTube Studio, Mailjet, and more. I can feed it long PDFs full of numbers and it can quickly crunch through the data like a math champion. I hoped it would steer me in the right direction, revealing what is actually working on my site so that I could double down on it in 2027.
+Before we can get into the more interesting questions, we have to start with data. (If this part bores you, skip down to [Is the internet dying?](#is_the_internet_dying).) The following sections break down analytics in all the major areas of my site. I include reports with metrics that I've never even provided before. In part this is because it's now much easier with AI &mdash; Claude can use APIs to reach into Google Analytics, YouTube Studio, Mailjet, and more. I can feed it long PDFs full of numbers and it can quickly crunch through the data like a math champion. I hoped it would steer me in the right direction, revealing what is actually working on my site so that I could double down on it in 2027.
 
 ### Site analytics (human traffic) {#site_analytics}
 
@@ -100,7 +100,12 @@ For decades Leavenworth languished, full of vacant storefronts, junked cars, and
 
 If you've never been to Leavenworth, this town is amazing. People drive hours and hours, over snowy mountain passes, just to get there. On the day we drove over, a winter storm hit Washington and the mountain passes required chains on all vehicles except AWD. 
 
-[pictures coming]
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; max-width: 640px; margin: 24px 0;">
+<figure style="margin: 0;"><a href="{{site.media}}/bavaria-leavenworth-1.jpg"><img src="{{site.media}}/bavaria-leavenworth-1.jpg" alt="Two people in a selfie on a snowy street lined with Bavarian-style buildings covered in colored lights" style="width: 100%; height: auto;" /></a><figcaption style="margin-bottom: 0;">Downtown Leavenworth at night</figcaption></figure>
+<figure style="margin: 0;"><a href="{{site.media}}/bavaria-leavenworth-2.jpg"><img src="{{site.media}}/bavaria-leavenworth-2.jpg" alt="Two people in winter coats seen through a window, with holiday lights reflected in the glass" style="width: 100%; height: auto;" /></a><figcaption style="margin-bottom: 0;">Lights reflected in a window</figcaption></figure>
+<figure style="margin: 0;"><a href="{{site.media}}/bavaria-leavenworth-3.jpg"><img src="{{site.media}}/bavaria-leavenworth-3.jpg" alt="Three people in a selfie in front of a gazebo and trees covered in white, green, and purple lights" style="width: 100%; height: auto;" /></a><figcaption style="margin-bottom: 0;">The gazebo and lit-up trees</figcaption></figure>
+<figure style="margin: 0;"><a href="{{site.media}}/bavaria-leavenworth-4.jpg"><img src="{{site.media}}/bavaria-leavenworth-4.jpg" alt="A man in glasses in front of snow-covered branches strung with lights, with the street below" style="width: 100%; height: auto;" /></a><figcaption style="margin-bottom: 0;">Snowy branches above the street</figcaption></figure>
+</div>
 
 It's really quite an experience. Now, why am I going on and on about Leavenworth? Because it might hold the key to the reinvention of a thriving internet. They reinvented their dying town into something that wasn't available anywhere else: a Bavarian village. Even if you fly to Germany and drive into Bavaria you won't find a town like this, since modern Bavaria can't lock its residents into Bavarian architecture, font, and style standards. Even a 76 gas station here has to render its logo, font, and building into something that resembles 19th century Bavaria.
 
